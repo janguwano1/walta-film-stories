@@ -21,7 +21,7 @@ export const upcoming = [
 ] as const;
 export type GalleryPhoto = { src: string; title: string; category: 'Film stills' | 'Behind the scenes' | 'Press'; wide?: boolean; feature?: boolean };
 
-const newMoments = Object.entries(import.meta.glob<{ url: string }>('../../assets/gallery/walta-moment-*.jpg.asset.json', { eager: true, import: 'default' })).sort(([a],[b])=>a.localeCompare(b)).map(([,m],i):GalleryPhoto=>({src:m.url,title:`Walta Doc Production moment ${i+1}`,category:'Behind the scenes',wide:i%7===0}));
+const newMoments = Object.entries(import.meta.glob<{ url: string }>('../../assets/gallery/walta-moment-*.jpg.asset.json', { eager: true, import: 'default' })).sort(([a],[b])=>Number(a.match(/moment-(\d+)/)?.[1] ?? 0)-Number(b.match(/moment-(\d+)/)?.[1] ?? 0)).map(([,m],i):GalleryPhoto=>({src:m.url,title:`Walta Doc Production moment ${i+1}`,category:'Behind the scenes',wide:i%7===0}));
 export const photos: GalleryPhoto[] = [...newMoments];
 export function pageMeta(title:string, description:string) {
  return {meta:[{title:`${title} — Walta Doc Production`},{name:'description',content:description},{property:'og:title',content:`${title} — Walta Doc Production`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]};

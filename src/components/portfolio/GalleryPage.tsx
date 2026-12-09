@@ -44,7 +44,6 @@ export function GalleryPage() {
           {filtered.map((p, i) => (
             <Button key={p.src} variant="ghost" className={`gx-tile${p.wide ? ' is-wide' : ''}`} onClick={() => setIndex(i)} aria-label={`View ${p.title}`}>
               <img src={p.src} alt={p.title} loading="lazy" />
-              <span className="gx-caption"><small>{p.category.toUpperCase()}</small><b>{p.title}</b></span>
             </Button>
           ))}
         </div>

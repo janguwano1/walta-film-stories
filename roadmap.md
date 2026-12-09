@@ -27,3 +27,6 @@
 - [x] Change both home hero layouts to “THE REEL” / “WALTA REEL” and replace the old film synopsis with matching showreel copy.
 - [x] Apply a classic, compact visual refresh and phone-specific refinements across Home, About, Projects, Updates, Gallery, Contact and film pages.
 - [x] Verify desktop and mobile layouts, navigation, page links and overflow; fix any regressions.
+- [x] Add additional photos from Walta’s LinkedIn posts, excluding every photo already supplied and present in the Gallery.
+- [x] Remove text captions overlaid on Gallery images.
+- [x] Verify the updated Gallery on desktop and mobile, including duplicate checks and image loading.
