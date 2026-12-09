@@ -22,7 +22,10 @@ export const upcoming = [
  {title:'Disco of the Dead',type:'Upcoming project · Release to be announced',description:'A new film in Walta’s developing slate. Further release and screening details are still to be confirmed.'},
 ] as const;
 export type GalleryPhoto = { src: string; title: string; category: 'Film stills' | 'Behind the scenes' | 'Press'; wide?: boolean; feature?: boolean };
+
+const newMoments = Object.entries(import.meta.glob<{ url: string }>('../../assets/gallery/walta-moment-*.jpg.asset.json', { eager: true, import: 'default' })).sort(([a],[b])=>a.localeCompare(b)).map(([,m],i):GalleryPhoto=>({src:m.url,title:`Walta Doc Production moment ${i+1}`,category:'Behind the scenes',wide:i%7===0}));
 export const photos: GalleryPhoto[] = [
+ ...newMoments,
  {src:interviewPhoto.url,title:'Walta Gabriel Busulwa on Front Row Podcast',category:'Press',wide:true},
  {src:'/site-assets/64015737089cc845.avif',title:'Soldiers ready for action',category:'Film stills',wide:true},
  {src:'/site-assets/f38b6b6198c90827.avif',title:'Mr. Kintu dragged from his home',category:'Film stills'},
