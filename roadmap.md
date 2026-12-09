@@ -30,3 +30,12 @@
 - [x] Add additional photos from Walta’s LinkedIn posts, excluding every photo already supplied and present in the Gallery.
 - [x] Remove text captions overlaid on Gallery images.
 - [x] Verify the updated Gallery on desktop and mobile, including duplicate checks and image loading.
+
+## Current request — mock admin and image viewer
+
+- [ ] Redesign the Gallery photo viewer with elegant navigation, counters, zoom, download and mobile controls.
+- [ ] Build a mock /admin dashboard with browser-saved edits; no live authentication or database until the user asks to connect them.
+- [ ] Make shared site settings, page copy, films, updates and gallery photos editable and reflect saved changes on the public site.
+- [ ] Add import/export and reset controls so the mock content can be backed up and restored.
+- [ ] Verify the admin editing flow, public-site updates, photo viewer and mobile layouts.
+- [ ] Add Vercel deployment configuration and verify production routes and hosted images.
