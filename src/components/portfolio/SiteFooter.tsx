@@ -5,7 +5,7 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="site-footer-inner">
-        <h2 className="site-footer-title">FOLLOW WALTA</h2>
+        <h2 className="site-footer-title">Like &amp; Follow OUR journey on Social Media!</h2>
         <SocialLinks />
         <p className="site-footer-brand">WALTA DOC PRODUCTION</p>
         <div className="site-footer-row">

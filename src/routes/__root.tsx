@@ -15,6 +15,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import "../styles/bio.css";
 import "../styles/portfolio.css";
+import "../styles/classic.css";
 import { SiteHeader } from "@/components/portfolio/SiteHeader";
 import { DonateButton } from "@/components/portfolio/DonateDialog";
 import { SiteFooter } from "@/components/portfolio/SiteFooter";

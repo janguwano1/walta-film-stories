@@ -18,5 +18,12 @@
 
 - Set the Home closing band to "STORIES ROOTED IN AFRICA" and rebrand footer/titles to Walta Gabriel (done)
 
-- Replace closing image with playing video; shorten closing and footer text (in progress)
-- Verify real social accounts and contact details across Home and Contact (in progress)
+- Replace closing image with playing video; shorten closing and footer text (done)
+- Verify real social accounts and contact details across Home and Contact (done)
+
+## Current request
+
+- [x] Show “Like & Follow OUR journey on Social Media!” in the footer on every page, with consistent social icons.
+- [x] Change both home hero layouts to “THE REEL” / “WALTA REEL” and replace the old film synopsis with matching showreel copy.
+- [x] Apply a classic, compact visual refresh and phone-specific refinements across Home, About, Projects, Updates, Gallery, Contact and film pages.
+- [x] Verify desktop and mobile layouts, navigation, page links and overflow; fix any regressions.

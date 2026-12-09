@@ -402,3 +402,27 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 #main_MF #comp-mhs1bc6l #comp-mhs1bc7o { contain:none !important; container-type:normal !important; }
 #main_MF #comp-mhs1bc6l .comp-mhs1bc7k-container { align-items:center !important; justify-content:center !important; align-content:center !important; }
 #main_MF #comp-mhs1bc6l #comp-mrxyhu96 { position:absolute !important; top:50% !important; left:0 !important; right:0 !important; transform:translateY(-50%) !important; padding:0 24px; box-sizing:border-box; }
+
+/* Classic compact phone treatment; the fixed Rooted in Africa band stays unchanged. */
+@media (max-width:767px) {
+  #main_MF #comp-mrxye4bt .hero-portrait { height:220px !important; }
+  #main_MF #comp-mrxye4bt .max-width-container { margin:0 20px; padding:16px 0 28px !important; gap:12px 10px !important; }
+  #main_MF #comp-mrxye4bt h1 { font-size:32px !important; line-height:1.1 !important; }
+  #main_MF #comp-mrxye4bt p { font-size:14px !important; line-height:1.65 !important; }
+  #main_MF #comp-mrxyfxuw,
+  #main_MF #comp-mrxyfxux3 { height:44px !important; min-height:44px !important; }
+  #main_MF #comp-mrxyfxy0 h4 { margin:0; font-size:13px !important; line-height:1.2 !important; }
+  #main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) { min-height:44px !important; height:44px !important; }
+  #main_MF .hero-name :is(h1,h2,h3,h4) { font-size:20px !important; line-height:1.25 !important; white-space:normal !important; overflow-wrap:anywhere; }
+  #main_MF .hero-bio p { font-size:14px !important; line-height:1.65 !important; }
+  #main_MF .home-updates { padding:32px 16px 38px; }
+  #main_MF .home-updates-top { margin-bottom:20px; }
+  #main_MF .home-updates-top h2 { font-size:24px; }
+  #main_MF .home-updates .news-item h3 { font-size:17px; }
+  #main_MF .home-updates .news-item p { font-size:14px; line-height:1.6; }
+  #main_MF #comp-kbgakxmn_r_comp-mseu941z { margin:24px 20px 20px !important; }
+  #main_MF #comp-kbgakxmn_r_comp-mseu941z h2 { font-size:24px !important; line-height:1.4 !important; }
+  #main_MF #comp-kbgakxmn_r_comp-mseu7v8v .verified-social-links a,
+  #main_MF #comp-kbgakxmn_r_comp-mseu7v8v .verified-social-links svg { width:50px; height:50px; }
+  #main_MF #comp-kbgakxmn_r_comp-mrxyjzyj h3 { font-size:26px !important; }
+}

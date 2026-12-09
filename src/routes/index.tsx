@@ -267,18 +267,18 @@ function DesktopPage() {
                                       <div className="builder-root builder-root comp-mrxyfxv12 _background_x7ip3_1 _mask_x7ip3_35 background" id="comp-mrxyfxv12" />
                                     </div>
                                     <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyfxy0 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyfxy0">
-                                      <h4>THE FILM</h4>
+                                      <h4>THE REEL</h4>
                                     </div>
                                   </div>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyfy13 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyfy13">
                                   <h1>
-                                    <span>The Silence We Flee</span>
+                                    <span>WALTA REEL</span>
                                   </h1>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mry1spdx _wrichtext_aqg9v_1 wrichtext" id="comp-mry1spdx">
                                   <p>
-                                    <span>After witnessing the state-sponsored murder of her family, a young African woman flees to the United States seeking asylum — only to discover the regime she escaped has followed her, and the truth she carries may cost her life.</span>
+                                    <span>A showreel of Walta Gabriel Busulwa’s documentary and fiction work — stories rooted in Africa, told with care, and shared with audiences around the world.</span>
                                   </p>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-mrxyfy6x-presets-wrapper"}>
@@ -946,7 +946,7 @@ function MobilePage() {
                                 <div className="_logo_ackza_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqn9" id="comp-mb7ogqrp_r_comp-mrxyjqn9">
                                   <a className="_linkLayer_ackza_12" href="/" target="_self">
                                     <div data-ce="wow-image" className="_image_8j9vj_1" style={{ "--wix-img-max-width": "max(1076px, 100%)" } as CSSProperties}>
-                                      <img style={{ width: "120px", height: "44px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} alt="Walta Doc Production" fetchPriority="high" src="/site-assets/60a5008376c8766a.avif" />
+                                      <img style={{ width: "120px", height: "44px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} alt="Walta Doc Production" fetchPriority="high" src="/__l5e/assets-v1/25860efc-bba1-4943-a399-df4cdbef398c/walta-doc-production-logo.png" />
                                     </div>
                                   </a>
                                 </div>
@@ -1092,18 +1092,18 @@ function MobilePage() {
                                       <div className="builder-root builder-root comp-mrxyfxv12 _background_x7ip3_1 _mask_x7ip3_35 background" id="comp-mrxyfxv12" />
                                     </div>
                                     <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyfxy0 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyfxy0">
-                                      <h4>THE FILM</h4>
+                                      <h4>THE REEL</h4>
                                     </div>
                                   </div>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyfy13 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyfy13">
                                   <h1>
-                                    <span>The Silence We Flee</span>
+                                    <span>WALTA REEL</span>
                                   </h1>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mry1spdx _wrichtext_aqg9v_1 wrichtext" id="comp-mry1spdx">
                                   <p>
-                                    <span>After witnessing the state-sponsored murder of her family, a young African woman flees to the United States seeking asylum — only to discover the regime she escaped has followed her, and the truth she carries may cost her life.</span>
+                                    <span>A showreel of Walta Gabriel Busulwa’s documentary and fiction work — stories rooted in Africa, told with care, and shared with audiences around the world.</span>
                                   </p>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-mrxyfy6x-presets-wrapper"} data-preset="z78117e4f">
