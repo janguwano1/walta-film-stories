@@ -1,0 +1,387 @@
+/* Repairs preserve captured structures and source menu styles. */
+.hamburger-menu { position: fixed; inset: 0; z-index: 10000; }
+[data-gallery-hidden="true"] { display: none !important; }
+.expand-gallery .wixui-gallery__container { display: block; transform: none; }
+.expand-gallery .wixui-gallery__item { width: 100%; }
+.expand-gallery .scroller { transform: none; }
+.expand-gallery[open] { visibility: visible; opacity: 1; pointer-events: auto; }
+
+/* The captured background container must fill wider preview windows. */
+@media (min-width: 768px) {
+  #main_MF section > ._internalContainerRoot_1xyyz_1 {
+    width: 100%;
+    max-width: none;
+  }
+  #main_MF #bgImg_comp-mrxye5pc1 img {
+    width: 100% !important;
+    max-width: none;
+  }
+}
+
+/* Site palette: all-blue — deep navy backgrounds with bright azure accents. */
+:root, :host, .spxThemeOverride, body, body * {
+  --wix-color-1: 6,11,30 !important; --wix-color-2: 11,22,56 !important; --wix-color-3: 22,41,79 !important;
+  --wix-color-4: 200,215,245 !important; --wix-color-5: 245,248,255 !important;
+  --wix-color-6: 11,22,56 !important; --wix-color-7: 22,41,79 !important; --wix-color-8: 63,169,245 !important;
+  --wix-color-9: 200,215,245 !important; --wix-color-10: 245,248,255 !important; --wix-color-11: 11,22,56 !important;
+  --wix-color-12: 22,41,79 !important; --wix-color-13: 30,95,216 !important; --wix-color-14: 200,215,245 !important;
+  --wix-color-15: 245,248,255 !important; --wix-color-16: 11,22,56 !important; --wix-color-17: 22,41,79 !important;
+  --wix-color-18: 30,95,216 !important; --wix-color-19: 200,215,245 !important; --wix-color-20: 245,248,255 !important;
+  --wix-color-21: 11,22,56 !important; --wix-color-22: 22,41,79 !important; --wix-color-23: 30,95,216 !important;
+  --wix-color-24: 200,215,245 !important; --wix-color-25: 245,248,255 !important; --wix-color-26: 6,11,30 !important;
+  --wix-color-27: 245,248,255 !important; --wix-color-28: 11,22,56 !important; --wix-color-29: 22,41,79 !important;
+  --wix-color-30: 200,215,245 !important; --wix-color-31: 63,169,245 !important; --wix-color-32: 30,95,216 !important;
+  --wix-color-33: 20,45,100 !important; --wix-color-34: 8,16,44 !important; --wix-color-38: 63,169,245 !important;
+  --wix-color-40: 6,11,30 !important;
+}
+body { background-color: rgb(6,11,30); }
+/* Tint the captured gold logo toward the blue palette. */
+._logo_ackza_1 img { filter: hue-rotate(196deg) saturate(1.4) brightness(1.06); }
+/* Seven menu items must fit the header width. */
+nav.navbar ul._container_o27jg_173 { column-gap: 0.25rem !important; }
+nav.navbar li._listItem_1xgw8_1 { gap: 0 !important; }
+nav.navbar ._labelContainer_1xgw8_18 { padding-inline: 0.7rem !important; }
+nav.navbar li._listItem_1xgw8_1 { width: auto !important; flex: 0 0 auto !important; min-width: 0 !important; }
+nav.navbar ._divider_1xgw8_205 { display: none !important; }
+
+/* Captured theme palette and form colours re-mapped to the blue palette. */
+:root, :host, .spxThemeOverride { --color_0: 6,11,30 !important; --color_1: 6,11,30 !important; --color_2: 11,22,56 !important; --color_3: 22,41,79 !important; --color_4: 200,215,245 !important; --color_5: 245,248,255 !important; --color_6: 11,22,56 !important; --color_7: 22,41,79 !important; --color_8: 63,169,245 !important; --color_9: 200,215,245 !important; --color_10: 245,248,255 !important; --color_11: 6,11,30 !important; --color_12: 11,22,56 !important; --color_13: 22,41,79 !important; --color_14: 200,215,245 !important; --color_15: 245,248,255 !important; --color_16: 11,22,56 !important; --color_17: 22,41,79 !important; --color_18: 63,169,245 !important; --color_19: 200,215,245 !important; --color_20: 245,248,255 !important; --color_21: 11,22,56 !important; --color_22: 22,41,79 !important; --color_23: 30,95,216 !important; --color_24: 200,215,245 !important; --color_25: 245,248,255 !important; --color_26: 11,22,56 !important; --color_27: 22,41,79 !important; --color_28: 30,95,216 !important; --color_29: 200,215,245 !important; --color_30: 245,248,255 !important; --color_31: 11,22,56 !important; --color_32: 22,41,79 !important; --color_33: 30,95,216 !important; --color_34: 200,215,245 !important; --color_35: 245,248,255 !important; --color_36: 6,11,30 !important; --color_37: 245,248,255 !important; --color_38: 11,22,56 !important; --color_39: 22,41,79 !important; --color_40: 200,215,245 !important; --color_41: 63,169,245 !important; --color_42: 30,95,216 !important; --color_43: 20,45,100 !important; --color_44: 8,16,44 !important; --color_45: 245,248,255 !important; --color_46: 245,248,255 !important; --color_47: 245,248,255 !important; --color_48: 63,169,245 !important; --color_49: 245,248,255 !important; --color_50: 6,11,30 !important; --color_51: 63,169,245 !important; --color_52: 245,248,255 !important; --color_53: 6,11,30 !important; --color_54: 22,41,79 !important; --color_55: 22,41,79 !important; --color_56: 6,11,30 !important; --color_57: 6,11,30 !important; --color_58: 63,169,245 !important; --color_59: 63,169,245 !important; --color_60: 6,11,30 !important; --color_61: 63,169,245 !important; --color_62: 63,169,245 !important; --color_63: 22,41,79 !important; --color_64: 22,41,79 !important; --color_65: 63,169,245 !important; }
+* { --borderColor-rgb: 245,248,255 !important; --buttonsBackgroundColor: 63,169,245 !important; --buttonsBackgroundColor-rgb: 63,169,245 !important; --buttonsBackgroundColorHover: 63,169,245 !important; --buttonsBackgroundColorHover-rgb: 63,169,245 !important; --buttonsBorderColor-rgb: 6,11,30 !important; --buttonsColor: 6,11,30 !important; --buttonsColor-rgb: 6,11,30 !important; --buttonsColorHover: 6,11,30 !important; --buttonsColorHover-rgb: 6,11,30 !important; --dropdownBackgroundColor: 6,11,30 !important; --dropdownBackgroundColor-rgb: 6,11,30 !important; --dropdownOptionTextColor: 245,248,255 !important; --dropdownOptionTextColor-rgb: 245,248,255 !important; --formBackground: 6,11,30 !important; --formBackground-rgb: 6,11,30 !important; --headerFiveColor: 245,248,255 !important; --headerFiveColor-rgb: 245,248,255 !important; --headerFourColor: 245,248,255 !important; --headerFourColor-rgb: 245,248,255 !important; --headerOneColor: 245,248,255 !important; --headerOneColor-rgb: 245,248,255 !important; --headerSixColor: 245,248,255 !important; --headerSixColor-rgb: 245,248,255 !important; --headerThreeColor: 245,248,255 !important; --headerThreeColor-rgb: 245,248,255 !important; --headerTwoColor: 245,248,255 !important; --headerTwoColor-rgb: 245,248,255 !important; --inputBackgroundColor: 6,11,30 !important; --inputBackgroundColor-rgb: 6,11,30 !important; --inputBackgroundColorHover: 6,11,30 !important; --inputBackgroundColorHover-rgb: 6,11,30 !important; --inputBorderColor-rgb: 245,248,255 !important; --inputBorderColorHover: 245,248,255 !important; --inputBorderColorHover-rgb: 245,248,255 !important; --inputLabelColor: 245,248,255 !important; --inputLabelColor-rgb: 245,248,255 !important; --inputNoteColor: 200,215,245 !important; --inputNoteColor-rgb: 200,215,245 !important; --inputOptionColor: 245,248,255 !important; --inputOptionColor-rgb: 245,248,255 !important; --inputPlaceholderColor: 200,215,245 !important; --inputPlaceholderColor-rgb: 200,215,245 !important; --inputSelectionColor: 63,169,245 !important; --inputSelectionColor-rgb: 63,169,245 !important; --inputValueColor: 245,248,255 !important; --inputValueColor-rgb: 245,248,255 !important; --linkColor: 63,169,245 !important; --linkColor-rgb: 63,169,245 !important; --nextButtonBackgroundColor: 63,169,245 !important; --nextButtonBackgroundColor-rgb: 63,169,245 !important; --nextButtonBackgroundColorHover: 63,169,245 !important; --nextButtonBackgroundColorHover-rgb: 63,169,245 !important; --nextButtonBorderColor-rgb: 6,11,30 !important; --nextButtonBorderColorHover-rgb: 6,11,30 !important; --nextButtonColor: 6,11,30 !important; --nextButtonColor-rgb: 6,11,30 !important; --nextButtonColorHover: 6,11,30 !important; --nextButtonColorHover-rgb: 6,11,30 !important; --paragraphColor: 245,248,255 !important; --paragraphColor-rgb: 245,248,255 !important; --previousButtonBackgroundColor: 63,169,245 !important; --previousButtonBackgroundColor-rgb: 63,169,245 !important; --previousButtonBackgroundColorHover: 63,169,245 !important; --previousButtonBackgroundColorHover-rgb: 63,169,245 !important; --previousButtonBorderColor: 245,248,255 !important; --previousButtonBorderColor-rgb: 245,248,255 !important; --previousButtonBorderColorHover-rgb: 6,11,30 !important; --previousButtonColor: 245,248,255 !important; --previousButtonColor-rgb: 245,248,255 !important; --previousButtonColorHover: 6,11,30 !important; --previousButtonColorHover-rgb: 6,11,30 !important; --shadowColor-rgb: 245,248,255 !important; --submitButtonBackgroundColor: 6,11,30 !important; --submitButtonBackgroundColor-rgb: 6,11,30 !important; --submitButtonBackgroundColorHover: 63,169,245 !important; --submitButtonBackgroundColorHover-rgb: 63,169,245 !important; --submitButtonBorderColor-rgb: 6,11,30 !important; --submitButtonBorderColorHover-rgb: 6,11,30 !important; --submitButtonColor: 63,169,245 !important; --submitButtonColor-rgb: 63,169,245 !important; --submitButtonColorHover: 6,11,30 !important; --submitButtonColorHover-rgb: 6,11,30 !important; --thankYouMessageColor: 245,248,255 !important; --thankYouMessageColor-rgb: 245,248,255 !important; }
+
+/* Keep the imported hero content intact, with the portrait to its left. */
+#main_MF #comp-mrxye4bt { height: auto !important; min-height: 0 !important; }
+#main_MF #comp-mrxye5p9 { position: relative; display: block !important; height: auto !important; min-height: 0 !important; }
+#main_MF #comp-mrxye5p9 > ._backgroundLayer_1xyyz_25 { z-index: 0 !important; }
+#main_MF #comp-mrxye5p9 > ._backgroundLayer_1xyyz_25::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgb(var(--wix-color-1) / .3), rgb(var(--wix-color-1) / .82) 60%);
+  pointer-events: none;
+}
+/* Remove the captured viewport-sized parallax canvas, not the compact hero size. */
+#main_MF #comp-mrxye5pc1 [data-motion-part] {
+  position: absolute !important;
+  inset: 0 !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  animation: none !important;
+}
+#main_MF #bgImg_comp-mrxye5pc1, #main_MF #comp-mrxye5pc1 { height: 100% !important; overflow: hidden; }
+#main_MF #bgImg_comp-mrxye5pc1 {
+  background: rgb(var(--wix-color-1));
+}
+#main_MF #bgImg_comp-mrxye5pc1 .hero-background-image {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+  object-position: center;
+  filter: grayscale(1) brightness(.6) contrast(1.08);
+}
+@media (min-width: 768px) {
+  #main_MF #bgImg_comp-mrxye5pc1 .hero-background-image {
+    object-fit: cover;
+  }
+}
+#main_MF #bgImg_comp-mrxye5pc1::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(var(--wix-color-1) / .15), rgb(var(--wix-color-1) / .72));
+  pointer-events: none;
+}
+#main_MF #comp-mrxye4bt .max-width-container {
+  position: relative;
+  z-index: 2;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(4, min-content) !important;
+  align-content: center;
+  align-items: start;
+  width: 43%;
+  max-width: 640px;
+  margin: 0 5% 0 52%;
+  padding: 48px 0 !important;
+  gap: 22px 16px !important;
+  min-height: 600px !important;
+  height: auto !important;
+}
+#main_MF #comp-mrxye4bt .max-width-container > * {
+  position: relative !important;
+  margin: 0 !important;
+  inset: auto !important;
+  width: 100% !important;
+  max-width: 100%;
+  min-height: 0;
+  height: auto !important;
+  align-self: auto;
+  grid-area: auto !important;
+}
+#main_MF #comp-mrxye4bt .max-width-container > :nth-child(-n+3) { grid-column: 1 / -1 !important; }
+#main_MF #comp-mrxye4bt .max-width-container > .wix-presets-wrapper { display: block !important; }
+#main_MF #comp-mrxye4bt h1 { font-size: 56px !important; line-height: 1.08 !important; letter-spacing: 0; text-align: left !important; }
+#main_MF #comp-mrxye4bt p { font-size: 18px !important; line-height: 1.6 !important; text-align: left !important; }
+#main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) {
+  position: relative !important;
+  inset: auto !important;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 100%;
+  min-height: 54px !important;
+  height: 54px !important;
+  padding: 10px 12px !important;
+  box-sizing: border-box;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+#main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) .label { font-size: 16px !important; line-height: 1.2 !important; white-space: nowrap; letter-spacing: 0; }
+#main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) .animated-icon { width: 18px !important; height: 18px !important; }
+.hero-portrait {
+  position: absolute;
+  z-index: 2;
+  left: 2%;
+  right: auto;
+  bottom: 0;
+  height: 96%;
+  width: 48%;
+  max-width: 740px;
+  object-fit: contain;
+  object-position: center bottom;
+  border-radius: 0;
+  box-shadow: none;
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  #main_MF #comp-mrxye5p9 { min-height: 0; }
+  #main_MF #comp-mrxye4bt .max-width-container {
+    width: auto;
+    max-width: none;
+    margin: 0 24px;
+    padding: 24px 0 36px !important;
+    min-height: 0 !important;
+    gap: 16px 10px !important;
+  }
+  #main_MF #comp-mrxye4bt h1 { font-size: 36px !important; }
+  #main_MF #comp-mrxye4bt p { font-size: 16px !important; }
+  #main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) .label { font-size: 11px !important; }
+  .hero-portrait {
+    position: relative;
+    left: auto;
+    width: 100%;
+    height: 260px;
+    max-width: 100%;
+    grid-row: 1;
+  }
+}
+
+/* Keep the hero title readable where it meets the photo. */
+#main_MF #comp-mrxye5p9::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgb(var(--wix-color-1) / .35), rgb(var(--wix-color-1) / .82) 55%);
+}
+@media (max-width: 767px) {
+  #main_MF #comp-mrxye5p9::after {
+    background: rgb(var(--wix-color-1) / .72);
+  }
+}
+
+/* Header labels in caps */
+#main_MF [data-part="label"], header [data-part="label"] { text-transform: uppercase !important; letter-spacing: .08em; }
+
+/* Side slideshow (film section) */
+.side-slideshow { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; border-radius: 6px; background: rgb(var(--wix-color-1)); box-shadow: 0 20px 50px -20px color-mix(in oklab, #3FA9F5 45%, transparent); }
+.side-slideshow img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0 !important; transform: scale(1.15); filter: none !important; transition: opacity 1.4s ease, transform 6s ease-out !important; }
+.side-slideshow img.is-active { opacity: 1 !important; transform: scale(1); filter: none !important; }
+.side-slideshow-dots { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; gap: 8px; z-index: 2; }
+.side-slideshow-dots button { width: 9px; height: 9px; border-radius: 999px; border: 0; padding: 0; background: rgba(255,255,255,.45); cursor: pointer; transition: width .4s, background .4s; }
+.side-slideshow-dots button.is-active { width: 26px; background: #3FA9F5; }
+.side-slideshow-action { position: absolute; inset: auto 0 0; z-index: 1; display: flex; justify-content: flex-end; padding: 56px 16px 14px; background: linear-gradient(transparent, rgb(var(--wix-color-1) / .85)); pointer-events: none; }
+.side-slideshow .side-slide-button { pointer-events: auto; height: 36px; min-width: 108px; padding: 8px 14px; border-radius: 5px; background: rgb(var(--wix-color-8)); color: rgb(var(--wix-color-1)); font-family: public-sans, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0; text-decoration: none; }
+.side-slideshow .side-slide-button:hover { background: rgb(var(--wix-color-8)); filter: brightness(1.08); }
+.side-slideshow-dots button { min-width: 0; height: 9px; box-shadow: none; }
+#main_MF .existing-updates-heading { grid-area: 5 / 1 / 6 / 2; align-self: start; justify-self: start; margin: 76px 0 12px 4.4%; color: rgb(var(--wix-color-5)); font-family: public-sans, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.2; letter-spacing: 0; pointer-events: auto; }
+@media (max-width: 767px) {
+  #main_MF .existing-updates-heading { margin: 16px 24px; font-size: 28px; }
+  #main_MF #comp-ms9mi8r5 { margin-top: 64px; }
+}
+
+/* Keep awards outside the captured vision grid. */
+#main_MF #comp-mrxye4bt2 { flex-direction: column; }
+#main_MF #comp-mrxye5qe .comp-mrxye5qe-container { grid-template-rows: repeat(6, min-content); }
+#main_MF #comp-msdt0ioz { margin-bottom: 24px; }
+#main_MF .awards-section {
+  pointer-events: auto;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 26px 28px 30px;
+  background:
+    radial-gradient(120% 140% at 50% 0%, rgba(var(--wix-color-8), .22), transparent 62%),
+    linear-gradient(135deg, rgb(var(--wix-color-2)) 0%, rgb(var(--wix-color-3)) 55%, rgb(var(--wix-color-6)) 100%);
+  border-top: 1px solid rgba(var(--wix-color-8), .55);
+  border-bottom: 1px solid rgba(var(--wix-color-8), .55);
+}
+#main_MF .awards-heading { margin: 0 auto 22px; color: rgb(var(--wix-color-8)); font-family: public-sans, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2; letter-spacing: 0; text-transform: uppercase; text-align: center; }
+#main_MF .awards-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 18px; align-items: start; max-width: 1240px; margin: 0 auto; padding: 0; list-style: none; }
+#main_MF .award { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 0; }
+#main_MF .award-image { width: 100%; max-width: 104px; aspect-ratio: 1 / 1; object-fit: contain; filter: brightness(1.45) saturate(1.15) drop-shadow(0 6px 16px rgba(var(--wix-color-8), .45)); }
+#main_MF .award-title { display: block; margin-top: 10px; color: rgb(var(--wix-color-5)); font-family: public-sans, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.3; text-transform: uppercase; }
+@media (max-width: 1023px) {
+  #main_MF .awards-grid { grid-template-columns: repeat(8, 150px); overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x proximity; }
+  #main_MF .award { scroll-snap-align: start; }
+}
+@media (max-width: 767px) {
+  #main_MF .awards-section { padding: 20px 16px 24px; }
+  #main_MF .awards-heading { margin-bottom: 16px; font-size: 19px; }
+  #main_MF .awards-grid { gap: 12px; grid-template-columns: repeat(8, 126px); }
+  #main_MF .award-image { max-width: 84px; }
+  #main_MF .award-title { font-size: 13px; }
+}
+
+
+/* Works section action buttons */
+#main_MF #comp-mrxyh613 .works-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+#main_MF #comp-mrxyh613 .works-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 5px;
+  background: #3FA9F5;
+  color: #0A122A;
+  font-family: public-sans, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: filter .3s, transform .3s;
+}
+#main_MF #comp-mrxyh613 .works-action:hover,
+#main_MF #comp-mrxyh613 .works-action:focus-visible {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+@media (max-width: 767px) {
+  #main_MF #comp-mrxyh613 .works-actions { margin-top: 18px; gap: 10px; }
+  #main_MF #comp-mrxyh613 .works-action { padding: 10px 16px; font-size: 13px; }
+}
+
+/* Typewriter text: the full text is laid out invisibly so the section
+   never changes height while the characters are written. */
+.typing-text { position: relative; display: block; }
+.typing-ghost { visibility: hidden; display: block; }
+.typing-live { position: absolute; inset: 0; display: block; }
+.typing-caret { display: inline-block; width: 2px; height: 1em; margin: 0 1px -2px; background: #3FA9F5; animation: typing-blink .8s steps(1) infinite; }
+.typing-caret.is-done { animation: typing-blink 1s steps(1) 3 forwards; opacity: 0; }
+@keyframes typing-blink { 50% { opacity: 0; } }
+
+/* Empty import placeholders: these two captured containers kept only their
+   background layer (no photo, text or video survived the capture), so they
+   rendered as solid coloured rectangles below the Works buttons. */
+#main_MF #comp-msrs8zuw,
+#main_MF #comp-ms9m442p { display: none !important; }
+@media (max-width: 767px) {
+  .side-slideshow-action { padding: 36px 8px 8px; }
+  .side-slideshow .side-slide-button { height: 28px; min-width: 84px; padding: 4px 8px; font-size: 10px; }
+  .side-slideshow-dots { bottom: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .side-slideshow img { transition: opacity .3s; transform: none; filter: none; } }
+/* Old captured news items replaced by HomeUpdates */ #main_MF #comp-ms9ltd0r, #main_MF #comp-msdjr592, #main_MF #comp-msrs8zuw, #main_MF #comp-ms9m442p, #main_MF #comp-msdjs8bv, #main_MF #comp-msdjs8b4, #main_MF #comp-mrxyh6q3, #main_MF #comp-mrxyh728, #main_MF #comp-mrxyh6t4, #main_MF #comp-mrxyh74w, #main_MF #comp-ms9mi8r5, #main_MF #comp-msdjylh1, #main_MF #comp-msdkdd53, #main_MF #comp-ms9m07e2, #main_MF #comp-msdjzyqu, #main_MF #comp-msdjzyrh, #main_MF #comp-msdkg4z9, #main_MF #comp-msdkgkzm, #main_MF #comp-mrxyh6a0, #main_MF #comp-mrxyh6cp, #main_MF .existing-updates-heading { display:none !important; }
+/* Updates band sits directly below Works, where the captured news band was:
+   the page grid places sections by row, so give the band Works' next row and
+   push Filmmaker's Vision (and the awards inside it) one row down. */
+#main_MF .home-updates { grid-row: 5 / 6 !important; grid-column: 1 / 2 !important; }
+#main_MF #comp-mrxye4bt2 { grid-row: 6 / 7 !important; }
+/* Orphan Watch / Read Article buttons from the captured news items: their
+   photos and headings are hidden above, so these links floated in the Works
+   band as dead space. */
+#main_MF #comp-msdjs89m, #main_MF #comp-mrxyh6vu, #main_MF #comp-mrxyh77i,
+#main_MF #comp-msdjzypv, #main_MF #comp-msdkhlgl, #main_MF #comp-mrxyh6ff { display: none !important; }
+
+/* Vision retains its original band while both captured layouts share the copy. */
+#main_MF #comp-mrxye5qe .comp-mrxye5qe-container {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) !important;
+  grid-template-rows: auto auto auto !important;
+  gap: 24px 48px !important;
+  width: 100% !important;
+  max-width: none !important;
+  padding: 48px 4.4% !important;
+  box-sizing: border-box;
+}
+#main_MF #comp-mrxye5qe .comp-mrxye5qe-container > * {
+  display: block !important;
+  position: relative !important;
+  inset: auto !important;
+  margin: 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+}
+#main_MF #comp-mrxye5qe [data-interact-key$="/comp-mrxygkit"] { grid-area: 1 / 1 / 2 / 2 !important; }
+#main_MF #comp-mrxye5qe [data-interact-key$="/comp-mrxygklf"] { grid-area: 2 / 1 / 3 / 2 !important; }
+#main_MF #comp-mrxye5qe [data-interact-key$="/comp-mrxygkr8"] { display: none !important; }
+#main_MF #comp-msdtkatw { display: none !important; }
+#main_MF #comp-mrxye5qe .comp-msdt0ioz-presets-wrapper { grid-area: 3 / 1 / 4 / 2 !important; }
+#main_MF #comp-mry196sf { grid-area: 1 / 2 / 4 / 3 !important; align-self: center; justify-self: center; max-width: 320px !important; }
+#main_MF #comp-mry196sm,
+#main_MF #comp-mry18hpw,
+#main_MF #comp-mry18hpw :is(a, div, picture) { position: relative !important; inset: auto !important; width: 100% !important; height: auto !important; min-height: 0 !important; margin: 0 !important; display: block !important; }
+#main_MF #comp-mry18hpw img { display: block; width: 100% !important; height: auto !important; aspect-ratio: 800 / 989; object-fit: contain !important; filter: none !important; opacity: 1 !important; border-radius: 6px; }
+#main_MF :is(#comp-mrxygkit, #comp-mrxygklf) { width: 100% !important; height: auto !important; margin: 0 !important; }
+#main_MF #comp-mrxygkit h3 { font-size: 36px !important; line-height: 1.2 !important; }
+#main_MF .vision-copy p { margin: 0 !important; font-size: 18px !important; line-height: 1.6 !important; }
+#main_MF #comp-msdt0ioz { margin: 0 !important; max-width: 100%; }
+@media (max-width: 767px) {
+  #main_MF #comp-mrxye5qe .comp-mrxye5qe-container { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: repeat(4, auto) !important; padding: 32px 24px !important; gap: 24px !important; }
+  #main_MF #comp-mry196sf { grid-area: 3 / 1 / 4 / 2 !important; max-width: 280px !important; }
+  #main_MF #comp-mrxye5qe .comp-msdt0ioz-presets-wrapper { grid-area: 4 / 1 / 5 / 2 !important; }
+  #main_MF #comp-mrxygkit h3 { font-size: 28px !important; }
+  #main_MF .vision-copy p { font-size: 16px !important; }
+  #main_MF #comp-msdt0ioz .label { white-space: normal; font-size: 13px !important; }
+}
+
+/* The captured reveal animation never fires for the closing band on phones,
+   which left the heading invisible; keep the line shown on every device. */
+#main_MF #comp-mhs1bc6l #comp-mrxyhu96,
+#main_MF #comp-mhs1bc6l #comp-mrxyhu96 h2 {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* Closing footage replaces the captured parallax photograph without growing the band. */
+#main_MF #comp-mhs1bc6l #comp-mhs1bc7k { position:relative !important; min-height:320px !important; height:320px !important; overflow:hidden; }
+#main_MF #comp-mhs1bc6l :is([data-motion-part], #bgImg_comp-mhs1bc7o) { position:absolute !important; inset:0 !important; width:100% !important; height:100% !important; margin:0 !important; padding:0 !important; transform:none !important; animation:none !important; }
+#main_MF .closing-background-video { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:none; }
+#main_MF #comp-mhs1bc6l .comp-mhs1bc7k-container { position:absolute !important; inset:0 !important; display:flex !important; align-items:center; justify-content:center; height:auto !important; min-height:0 !important; margin:0 !important; padding:24px !important; box-sizing:border-box; pointer-events:none; }
+#main_MF #comp-mhs1bc6l .comp-mhs1bc7k-container > div { position:relative !important; margin:0 !important; width:100% !important; height:auto !important; }
+#main_MF #comp-mhs1bc6l #comp-mrxyhu96 { width:100% !important; height:auto !important; margin:0 !important; }
+#main_MF #comp-mhs1bc6l h2 { font-size:44px !important; line-height:1.15 !important; text-align:center; letter-spacing:0 !important; color:rgb(var(--wix-color-5)) !important; }
+#main_MF .closing-video-toggle { position:absolute; right:20px; bottom:20px; z-index:10; pointer-events:auto; }
+#main_MF #comp-kbgakxmn_r_comp-mseu941z h2 { font-size:28px !important; line-height:1.25 !important; }
+#main_MF #comp-kbgakxmn_r_comp-mrxyjzyj h3 { font-size:36px !important; line-height:1.2 !important; }
+#main_MF #comp-kbgakxmn_r_comp-mseu7v8v { width:100% !important; height:auto !important; }
+@media (max-width:767px) {
+  #main_MF #comp-mhs1bc6l #comp-mhs1bc7k { min-height:240px !important; height:240px !important; }
+  #main_MF #comp-mhs1bc6l h2 { font-size:28px !important; }
+  #main_MF #comp-kbgakxmn_r_comp-mseu941z h2 { font-size:22px !important; }
+  #main_MF #comp-kbgakxmn_r_comp-mrxyjzyj h3 { font-size:28px !important; }
+}

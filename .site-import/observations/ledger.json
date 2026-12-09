@@ -1,0 +1,115 @@
+[
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "document",
+    "trigger": "wheel through page",
+    "expected": "all sections and footer visible",
+    "observed": "reached footer; retained media includes some blurred captures",
+    "status": "partial",
+    "artifacts": [
+      "review.json",
+      "verification.json"
+    ]
+  },
+  {
+    "route": "/blank-2",
+    "viewport": "desktop",
+    "scroll_container": "document",
+    "trigger": "wheel through page",
+    "expected": "all sections and footer visible",
+    "observed": "reached footer; retained media includes some blurred captures",
+    "status": "partial",
+    "artifacts": [
+      "review.json",
+      "verification.json"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "document",
+    "trigger": "wheel through page",
+    "expected": "all sections and footer visible",
+    "observed": "reached footer; retained media includes some blurred captures",
+    "status": "partial",
+    "artifacts": [
+      "review.json",
+      "verification.json"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "trigger": "Menu",
+    "expected": "black fullscreen navigation with Home, About, Behind the Scenes",
+    "observed": "dialog and links exist but panel does not visibly cover page",
+    "status": "failed",
+    "artifacts": [
+      "menu-settled.png"
+    ]
+  },
+  {
+    "route": "/blank-2",
+    "viewport": "phone",
+    "scroll_container": "document",
+    "trigger": "wheel through page",
+    "expected": "all sections and footer visible",
+    "observed": "reached footer; retained media includes some blurred captures",
+    "status": "partial",
+    "artifacts": [
+      "review.json",
+      "verification.json"
+    ]
+  },
+  {
+    "route": "/blank-2",
+    "viewport": "phone",
+    "trigger": "Menu",
+    "expected": "black fullscreen navigation with Home, About, Behind the Scenes",
+    "observed": "dialog and links exist but panel does not visibly cover page",
+    "status": "failed",
+    "artifacts": [
+      "menu-settled.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop and phone",
+    "trigger": "STAY INFORMED / INVESTOR RELATIONS",
+    "expected": "scroll to corresponding form",
+    "observed": "both forms reached and fragments preserved",
+    "status": "passed",
+    "artifacts": [
+      "verification.json"
+    ]
+  },
+  {
+    "route": "/blank-2",
+    "viewport": "desktop and phone",
+    "trigger": "photo; next; previous; close",
+    "expected": "open photo, advance to second, return, close",
+    "observed": "passed with loaded images; some captures blurred",
+    "status": "passed",
+    "artifacts": [
+      "verification.json"
+    ]
+  },
+  {
+    "route": "/about",
+    "status": "blocked",
+    "reason": "Importer reference screenshot unavailable"
+  },
+  {
+    "route": "/",
+    "trigger": "Subscribe / SUBMIT INQUIRY",
+    "status": "blocked",
+    "reason": "Wix form delivery not connected; no submissions attempted"
+  },
+  {
+    "route": "/",
+    "trigger": "source entrance motion",
+    "status": "unverified",
+    "reason": "Source content reveals asynchronously; static capture does not reproduce all entrance motion"
+  }
+]

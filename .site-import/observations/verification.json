@@ -1,0 +1,136 @@
+[
+  {
+    "route": "/",
+    "phone": false,
+    "checks": [
+      {
+        "control": "STAY INFORMED",
+        "box": {
+          "x": 438.515625,
+          "y": 1087.4375,
+          "width": 791.15625,
+          "height": 218.78125
+        },
+        "url": "http://localhost:8080/#Fan%20Community",
+        "status": "pass"
+      },
+      {
+        "control": "INVESTOR RELATIONS",
+        "box": {
+          "x": 177.34375,
+          "y": 557.390625,
+          "width": 590.078125,
+          "height": 685.15625
+        },
+        "url": "http://localhost:8080/#Investor%20Relations",
+        "status": "pass"
+      }
+    ],
+    "errors": [],
+    "status": "pass"
+  },
+  {
+    "route": "/blank-2",
+    "phone": false,
+    "checks": [
+      {
+        "control": "gallery next",
+        "counter": "02 / 26",
+        "images": [
+          {
+            "alt": "Mr. Kintu dragged from his home",
+            "loaded": true
+          }
+        ],
+        "status": "pass"
+      }
+    ],
+    "errors": [],
+    "status": "pass"
+  },
+  {
+    "route": "/",
+    "phone": true,
+    "checks": [
+      {
+        "control": "phone menu",
+        "links": [
+          {
+            "text": "Home",
+            "href": "/"
+          },
+          {
+            "text": "About",
+            "href": "/about"
+          },
+          {
+            "text": "Behind the Scenes",
+            "href": "/blank-2"
+          }
+        ],
+        "status": "pass"
+      },
+      {
+        "control": "STAY INFORMED",
+        "box": {
+          "x": 24,
+          "y": 252.46875,
+          "width": 342,
+          "height": 338.78125
+        },
+        "url": "http://localhost:8080/#Fan%20Community",
+        "status": "pass"
+      },
+      {
+        "control": "INVESTOR RELATIONS",
+        "box": {
+          "x": 48,
+          "y": 20.9375,
+          "width": 294,
+          "height": 802.75
+        },
+        "url": "http://localhost:8080/#Investor%20Relations",
+        "status": "pass"
+      }
+    ],
+    "errors": [],
+    "status": "pass"
+  },
+  {
+    "route": "/blank-2",
+    "phone": true,
+    "checks": [
+      {
+        "control": "phone menu",
+        "links": [
+          {
+            "text": "Home",
+            "href": "/"
+          },
+          {
+            "text": "About",
+            "href": "/about"
+          },
+          {
+            "text": "Behind the Scenes",
+            "href": "/blank-2"
+          }
+        ],
+        "status": "pass"
+      },
+      {
+        "control": "gallery next",
+        "counter": "02 / 26",
+        "images": [
+          {
+            "alt": "Mr. Kintu dragged from his home",
+            "loaded": true
+          }
+        ],
+        "status": "pass"
+      }
+    ],
+    "errors": [],
+    "status": "pass"
+  }
+]

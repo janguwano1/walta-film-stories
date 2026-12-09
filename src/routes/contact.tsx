@@ -1,0 +1,8 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { SocialLinks } from '@/components/portfolio/SocialLinks';
+import { MapPin } from 'lucide-react';
+import { PageHeading } from '@/components/portfolio/PageHeading';
+import { EnquiryForm } from '@/components/portfolio/EnquiryForm';
+import { contactEmail,studioEmail,profileUrl,pageMeta } from '@/components/portfolio/data';
+export const Route=createFileRoute('/contact')({head:()=>pageMeta('Contact','Contact Walta Gabriel Busulwa and Waltadocs Media for filmmaking, press, screenings and event bookings.'),component:Contact});
+function Contact(){return <main className="portfolio-main"><PageHeading eyebrow="Start a conversation" title="LET’S CONNECT" intro="A film idea, a screening, a collaboration—or simply a conversation. I’d love to hear from you."/><section className="portfolio-section contact-layout"><div><p className="portfolio-eyebrow">Contact Walta</p><a className="contact-link" href={`mailto:${contactEmail}`}><small>DIRECT ENQUIRIES</small><strong>{contactEmail}</strong></a><a className="contact-link" href={`mailto:${studioEmail}`}><small>WALTADOCS MEDIA</small><strong>{studioEmail}</strong></a><a className="contact-link" href="tel:+14372248771"><small>STUDIO PHONE</small><strong>+1 (437) 224-8771</strong></a><a className="contact-link" href={profileUrl} target="_blank" rel="noreferrer"><small>OFFICIAL PROFILE</small><strong>FilmFreeway ↗</strong></a><SocialLinks /><p className="contact-location"><MapPin size={18}/> Toronto, Canada · Uganda</p></div><div><div className="section-top"><h2>SEND AN ENQUIRY</h2></div><EnquiryForm/></div></section></main>;}
