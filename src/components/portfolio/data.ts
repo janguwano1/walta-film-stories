@@ -1,5 +1,3 @@
-import interviewPhoto from '@/assets/walta-front-row-interview.jpg.asset.json';
-
 export const profileUrl = 'https://filmfreeway.com/WaltaGabrielBusulwa';
 export const contactEmail = 'waltagabrielbusulwa@gmail.com';
 export const studioEmail = 'waltadocs@gmail.com';
@@ -24,22 +22,7 @@ export const upcoming = [
 export type GalleryPhoto = { src: string; title: string; category: 'Film stills' | 'Behind the scenes' | 'Press'; wide?: boolean; feature?: boolean };
 
 const newMoments = Object.entries(import.meta.glob<{ url: string }>('../../assets/gallery/walta-moment-*.jpg.asset.json', { eager: true, import: 'default' })).sort(([a],[b])=>a.localeCompare(b)).map(([,m],i):GalleryPhoto=>({src:m.url,title:`Walta Doc Production moment ${i+1}`,category:'Behind the scenes',wide:i%7===0}));
-export const photos: GalleryPhoto[] = [
- ...newMoments,
- {src:interviewPhoto.url,title:'Walta Gabriel Busulwa on Front Row Podcast',category:'Press',wide:true},
- {src:'/site-assets/64015737089cc845.avif',title:'Soldiers ready for action',category:'Film stills',wide:true},
- {src:'/site-assets/f38b6b6198c90827.avif',title:'Mr. Kintu dragged from his home',category:'Film stills'},
- {src:'/site-assets/2f966dea3ca7484b.avif',title:'Last night for the Kintus',category:'Film stills'},
- {src:'/site-assets/36156672255b1322.avif',title:'At the U.S. Immigration Office',category:'Film stills',wide:true},
- {src:'/site-assets/02048c5e978e4029.avif',title:'Interview with KTVU',category:'Press'},
- {src:'/site-assets/a8e18a0a92b3266d.avif',title:'Filming in Santa Rosa',category:'Behind the scenes'},
- {src:'/site-assets/e316e32c0f62a984.avif',title:'Preparing the ICE scene',category:'Behind the scenes'},
- {src:'/site-assets/f57f9e908fedd6f7.avif',title:'On location in Petaluma',category:'Behind the scenes'},
- {src:'/site-assets/ec428775b19be166.png',title:'A conversation with Bay Area news',category:'Press',wide:true},
- {src:'/site-assets/3d2bb02030ad4b1e.png',title:'Planning the dance scene',category:'Behind the scenes'},
- {src:'/site-assets/53f2fac9b05addd1.jpg',title:'Naomi and Harriet',category:'Film stills',feature:true},
- {src:'/site-assets/c9292980e9577b5b.png',title:'Sound on set',category:'Behind the scenes'},
-];
+export const photos: GalleryPhoto[] = [...newMoments];
 export function pageMeta(title:string, description:string) {
  return {meta:[{title:`${title} — Walta Doc Production`},{name:'description',content:description},{property:'og:title',content:`${title} — Walta Doc Production`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]};
 }

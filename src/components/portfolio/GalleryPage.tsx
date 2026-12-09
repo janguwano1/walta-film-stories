@@ -2,13 +2,14 @@ import { useState } from 'react';
 import { ChevronLeft, ChevronRight, Expand } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
-import { photos } from './data';
+import { photos, type GalleryPhoto } from './data';
 import '@/styles/gallery.css';
 
-const categories = ['All', 'Film stills', 'Behind the scenes', 'Press'] as const;
+type GalleryCategory = 'All' | GalleryPhoto['category'];
+const categories: GalleryCategory[] = ['All', ...Array.from(new Set(photos.map(p => p.category)))];
 
 export function GalleryPage() {
-  const [category, setCategory] = useState<(typeof categories)[number]>('All');
+  const [category, setCategory] = useState<GalleryCategory>('All');
   const [index, setIndex] = useState<number | null>(null);
   const filtered = photos.filter(p => category === 'All' || p.category === category);
   const active = index === null ? undefined : filtered[index];
