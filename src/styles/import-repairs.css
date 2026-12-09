@@ -308,6 +308,9 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
    the page grid places sections by row, so give the band Works' next row and
    push Filmmaker's Vision (and the awards inside it) one row down. */
 #main_MF .home-updates { grid-row: 5 / 6 !important; grid-column: 1 / 2 !important; }
+/* The captured mesh containers switch pointer events off for their whole subtree,
+   which left the band's links and scroll arrows dead; restore them here. */
+#main_MF .home-updates { pointer-events: auto; }
 #main_MF #comp-mrxye4bt2 { grid-row: 6 / 7 !important; }
 /* Orphan Watch / Read Article buttons from the captured news items: their
    photos and headings are hidden above, so these links floated in the Works

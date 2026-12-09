@@ -25,3 +25,16 @@
 .home-updates-top { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:28px; }
 .home-updates-top h2 { margin:0; font:700 36px/1.2 public-sans,Arial,sans-serif; color:var(--foreground); }
 @media(max-width:600px) { .home-updates { padding:40px 16px 48px; } .home-updates-top h2 { font-size:28px; } }
+
+/* Home band: one row on desktop, the rest of the cards reached with the arrows. */
+.home-updates .home-updates-strip { display:flex; gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; -ms-overflow-style:none; padding-bottom:6px; }
+.home-updates .home-updates-strip::-webkit-scrollbar { display:none; }
+.home-updates .home-updates-strip .news-item { flex:0 0 calc((100% - 40px) / 3); min-width:0; scroll-snap-align:start; }
+@media(max-width:1000px) { .home-updates .home-updates-strip .news-item { flex-basis:calc((100% - 20px) / 2); } }
+@media(max-width:600px) { .home-updates .home-updates-strip { scroll-snap-type:none; } .home-updates .home-updates-strip .news-item { flex-basis:100%; } }
+.home-updates-tools { display:flex; align-items:center; gap:16px; }
+.home-updates-nav { display:flex; align-items:center; gap:8px; }
+.home-updates-nav button { display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; padding:0; border:1px solid var(--border); border-radius:50%; background:transparent; color:var(--foreground); cursor:pointer; transition:background .2s ease, color .2s ease, opacity .2s ease; }
+.home-updates-nav button:hover:not(:disabled) { background:var(--accent); color:var(--accent-foreground); }
+.home-updates-nav button:disabled { opacity:.35; cursor:default; }
+@media(prefers-reduced-motion:reduce) { .home-updates .home-updates-strip { scroll-behavior:auto; } }
