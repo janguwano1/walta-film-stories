@@ -379,13 +379,23 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 #main_MF #comp-mhs1bc6l #comp-mrxyhu96 { width:100% !important; height:auto !important; margin:0 !important; }
 #main_MF #comp-mhs1bc6l h2 { font-size:clamp(48px, 7vw, 110px) !important; text-shadow:0 2px 24px rgb(0 0 0 / 45%); line-height:1.15 !important; text-align:center; letter-spacing:0 !important; color:rgb(var(--wix-color-5)) !important; }
 #main_MF .closing-video-toggle { position:absolute; right:20px; bottom:20px; z-index:10; pointer-events:auto; }
-#main_MF #comp-kbgakxmn_r_comp-mseu941z h2 { font-size:28px !important; line-height:1.25 !important; }
+#main_MF #comp-kbgakxmn_r_comp-mseu941z { width:auto !important; max-width:100%; margin:32px 5% 36px !important; justify-self:stretch; }
+#main_MF #comp-kbgakxmn_r_comp-mseu941z h2 { font-size:46px !important; line-height:1.2 !important; letter-spacing:0; text-align:center; overflow-wrap:break-word; }
 #main_MF #comp-kbgakxmn_r_comp-mrxyjzyj h3 { font-size:36px !important; line-height:1.2 !important; }
-#main_MF #comp-kbgakxmn_r_comp-mseu7v8v { width:100% !important; height:auto !important; }
+#main_MF .comp-kbgakxmn_r_comp-mseu7v8v-presets-wrapper { grid-area:2 / 1 / 3 / 2 !important; width:100%; min-width:0; justify-self:center; }
+#main_MF #comp-kbgakxmn_r_comp-mseu7v8v { width:100% !important; height:auto !important; margin:0 0 28px !important; }
+#main_MF #comp-kbgakxmn_r_comp-mseu7v8v .verified-social-links { width:100%; justify-content:center; gap:20px; }
+#main_MF #comp-kbgakxmn_r_comp-mseu7v8v .verified-social-links a { width:60px; height:60px; color:var(--home-social-icon); }
+#main_MF #comp-kbgakxmn_r_comp-mseu7v8v .verified-social-links a:hover { color:var(--primary); }
+#main_MF #comp-kbgakxmn_r_comp-mseu7v8v .verified-social-links svg { width:60px; height:60px; stroke-width:2; }
+#main_MF #comp-kbgakxmn { --home-social-icon:#949494; }
 @media (max-width:767px) {
   #main_MF #comp-mhs1bc6l #comp-mhs1bc7k { min-height:70vh !important; height:70vh !important; }
   #main_MF #comp-mhs1bc6l h2 { font-size:clamp(40px, 12vw, 60px) !important; }
-  #main_MF #comp-kbgakxmn_r_comp-mseu941z h2 { font-size:22px !important; }
+  #main_MF #comp-kbgakxmn_r_comp-mseu941z { margin:32px 24px 24px !important; }
+  #main_MF #comp-kbgakxmn_r_comp-mseu941z h2 { font-size:28px !important; }
+  #main_MF #comp-kbgakxmn_r_comp-mseu7v8v .verified-social-links a,
+  #main_MF #comp-kbgakxmn_r_comp-mseu7v8v .verified-social-links svg { width:56px; height:56px; }
   #main_MF #comp-kbgakxmn_r_comp-mrxyjzyj h3 { font-size:28px !important; }
 }
 /* Fixed closing footage: drop captured containment so the video stays still while the band scrolls over it. */

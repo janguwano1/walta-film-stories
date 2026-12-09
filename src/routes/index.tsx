@@ -844,7 +844,7 @@ function DesktopPage() {
                               </div>
                               <div className={"comp-kbgakxmn_r_comp-mdr13kdg-container \x6dax-width-container"} role="group">
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mseu941z _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mseu941z">
-                                  <h2>FOLLOW WALTA</h2>
+                                  <h2>Like &amp; Follow OUR journey on Social Media!</h2>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-241afef1-74bd-4a10-843f-ac4928c25882 comp-kbgakxmn_r_comp-mseu7v8v-presets-wrapper"}>
                                   <div className="builder-root builder-root comp-kbgakxmn_r_comp-mseu7v8v _root_nclkt_2 _fallbackDirection_uix1w_1 link-bar" id="comp-kbgakxmn_r_comp-mseu7v8v">
@@ -1669,7 +1669,7 @@ function MobilePage() {
                               </div>
                               <div className={"comp-kbgakxmn_r_comp-mdr13kdg-container \x6dax-width-container"} role="group">
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mseu941z _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mseu941z">
-                                  <h2>FOLLOW WALTA</h2>
+                                  <h2>Like &amp; Follow OUR journey on Social Media!</h2>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-241afef1-74bd-4a10-843f-ac4928c25882 comp-kbgakxmn_r_comp-mseu7v8v-presets-wrapper"} data-preset="zfcfde1ff">
                                   <div className="builder-root builder-root comp-kbgakxmn_r_comp-mseu7v8v _root_nclkt_2 _fallbackDirection_uix1w_1 link-bar" id="comp-kbgakxmn_r_comp-mseu7v8v">
