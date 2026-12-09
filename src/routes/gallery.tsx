@@ -71,7 +71,7 @@ function DesktopPage() {
                                 <div id="comp-mscb37ij_r_comp-mrxyjqn9" className={"logo-wrapper _logo_ackza_1 builder-root builder-root comp-mscb37ij_r_comp-mrxyjqn9"}>
                                   <a className={"_linkLayer_ackza_12"} href="/" target="_self">
                                     <div data-ce="wow-image" className={"_image_8j9vj_1 "} style={{ "--wix-img-max-width": "max(1076px, 100%)" } as CSSProperties}>
-                                      <img alt="The-Silence-We-Flee-logo" data-ssr-src-done="true" fetchPriority="high" src="/site-assets/0d8910fc396b84ff.avif" style={{ width: "262px", height: "144px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} data-site-import-responsive="22" />
+                                      <img alt="Walta Doc Production" data-ssr-src-done="true" fetchPriority="high" src="/__l5e/assets-v1/25860efc-bba1-4943-a399-df4cdbef398c/walta-doc-production-logo.png" style={{ width: "262px", height: "144px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} data-site-import-responsive="22" />
                                     </div>
                                   </a>
                                 </div>
@@ -1836,7 +1836,7 @@ function MobilePage() {
                                 <div id="comp-mscb37ij_r_comp-mrxyjqn9" className={"logo-wrapper _logo_ackza_1 builder-root builder-root comp-mscb37ij_r_comp-mrxyjqn9"}>
                                   <a className={"_linkLayer_ackza_12"} href="/" target="_self">
                                     <div data-ce="wow-image" className={"_image_8j9vj_1 "} style={{ "--wix-img-max-width": "max(1076px, 100%)" } as CSSProperties}>
-                                      <img alt="The-Silence-We-Flee-logo" data-ssr-src-done="true" fetchPriority="high" src="/site-assets/60a5008376c8766a.avif" style={{ width: "120px", height: "44px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} />
+                                      <img alt="Walta Doc Production" data-ssr-src-done="true" fetchPriority="high" src="/site-assets/60a5008376c8766a.avif" style={{ width: "120px", height: "44px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} />
                                     </div>
                                   </a>
                                 </div>

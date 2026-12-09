@@ -36,7 +36,7 @@
 }
 body { background-color: rgb(6,11,30); }
 /* Tint the captured gold logo toward the blue palette. */
-._logo_ackza_1 img { filter: hue-rotate(196deg) saturate(1.4) brightness(1.06); }
+._logo_ackza_1 img { filter: none; }
 /* Seven menu items must fit the header width. */
 nav.navbar ul._container_o27jg_173 { column-gap: 0.25rem !important; }
 nav.navbar li._listItem_1xgw8_1 { gap: 0 !important; }

@@ -65,7 +65,7 @@
   width: 100%;
   height: calc(9.408vw - 0.54px);
   object-fit: contain;
-  filter: hue-rotate(196deg) saturate(1.4) brightness(1.06);
+  filter: none;
 }
 .bio-desktop-nav {
   display: flex;
@@ -258,7 +258,7 @@
 @media (max-width: 1023px) {
   .bio-page { --site-header-h: 122.94px; }
   .bio-brand { width: 17vw; min-width: 120px; margin-left: 42px; margin-top: calc(20.46px - 4.565vw); }
-  .bio-brand-logo { height: auto; aspect-ratio: 1 / 0.551; }
+  .bio-brand-logo { height: auto; aspect-ratio: auto; }
   .bio-desktop-nav { display: none; }
   .bio-menu-button { display: grid; place-items: center; width: 73.8px; height: 84.3px; margin-right: 42px; }
   .bio-mobile-nav { position: absolute; top: var(--site-header-h); right: 0; left: 0; display: grid; padding: 12px 24px 22px; background: var(--site-header-bg); border-top: 1px solid var(--bio-line); box-shadow: 0 24px 50px color-mix(in oklab, var(--background) 75%, transparent); }
@@ -269,7 +269,7 @@
 @media (max-width: 760px) {
   .bio-page { --site-header-h: max(56px, 17.95vw); }
   .bio-brand { width: 120px; min-width: 0; margin-left: 6.15vw; margin-top: calc(44px - 11.37vw); }
-  .bio-brand-logo { height: auto; aspect-ratio: 120 / 44; }
+  .bio-brand-logo { height: auto; aspect-ratio: auto; }
   .bio-menu-button { width: 10.78vw; height: 12.31vw; margin-right: 6.15vw; }
 }
 

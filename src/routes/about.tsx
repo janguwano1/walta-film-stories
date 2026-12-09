@@ -2,21 +2,22 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import portrait from "../assets/hero-portrait-cutout.png.asset.json";
 import "../styles/bio.css";
+import { filmArt } from "@/components/portfolio/filmArt";
 
 const selectedWork = [
   {
     number: "01",
-    title: "Masaka to Toronto",
-    type: "Documentary short · 2024",
-    description: "An internationally screened documentary, written, directed and produced by Walta, connecting African and diasporic experiences.",
-    honour: "Best Documentary · Uganda Film Festival 2025",
-  },
-  {
-    number: "02",
     title: "Last Taxi to Kawempe",
     type: "Short film · 2026",
     description: "A new short film written, directed and produced by Walta, continuing his work across narrative cinema.",
-    honour: "Writer · Director · Producer",
+    honour: "World premiere · New York African Film Festival 2026",
+  },
+  {
+    number: "02",
+    title: "Disco of the Dead",
+    type: "Documentary short · Upcoming",
+    description: "A Canada–Uganda co-production selected for Doclab Montreal Class of 2025.",
+    honour: "Upcoming · Doclab Montreal 2025",
   },
   {
     number: "03",
@@ -42,7 +43,7 @@ export const Route = createFileRoute("/about")({
 });
 
 function BioPage() {
-  const stills = ["/site-assets/64015737089cc845.avif", "/site-assets/36156672255b1322.avif", "/site-assets/2f966dea3ca7484b.avif"];
+  const stills = [filmArt["taxi"], filmArt["disco"], filmArt["zona"]];
   return (
     <div className="bio-page bx">
       <main>

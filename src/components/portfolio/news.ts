@@ -1,6 +1,7 @@
 import dallasImage from '@/assets/news/taff-dallas-weekly.jpg.asset.json';
 import vanguardImage from '@/assets/news/taff-vanguard.jpeg.asset.json';
 import mbuImage from '@/assets/news/last-taxi-mbu.jpg.asset.json';
+import doclabImage from '@/assets/news/doclab-montreal-mbu.jpg.asset.json';
 import thrImage from '@/assets/news/great-lakes-lab-thr.jpg.asset.json';
 
 export const news = [
@@ -25,6 +26,17 @@ export const news = [
     description: 'Walta’s latest short film is set for its world premiere at the 33rd New York African Film Festival, running across multiple New York venues in May 2026.',
     href: 'https://mbu.ug/2026/04/16/last-taxi-to-kawempe-premieres-at-new-york-african-film-festival-in-2026/',
     action: 'READ THE FESTIVAL STORY',
+  },
+  {
+    image: doclabImage.url,
+    imageAlt: 'Walta Gabriel Busuulwa at Doclab Montreal',
+    date: 'NOVEMBER 30, 2025',
+    dateTime: '2025-11-30',
+    source: 'MBU',
+    title: 'Walta Selected for Doclab Montreal Class of 2025',
+    description: 'Walta presented his Canada–Uganda documentary The Disco of the Dead to leaders from CBC, Al Jazeera, Sundance Institute, Visions du Réel and more — securing an official distributor for the film.',
+    href: 'https://mbu.ug/2025/11/30/ugandan-filmmaker-walta-gabriel-busuulwa-doclab-montreal/',
+    action: 'READ THE MBU STORY',
   },
   {
     image: vanguardImage.url,

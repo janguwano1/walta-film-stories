@@ -121,7 +121,7 @@ function DesktopPage() {
                                 <div className="_logo_ackza_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqn9" id="comp-mb7ogqrp_r_comp-mrxyjqn9">
                                   <a className="_linkLayer_ackza_12" href="/" target="_self">
                                     <div data-ce="wow-image" className="_image_8j9vj_1" style={{ "--wix-img-max-width": "max(1076px, 100%)" } as CSSProperties}>
-                                      <img style={{ width: "262px", height: "144px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} alt="The-Silence-We-Flee-logo" fetchPriority="high" src="/site-assets/0d8910fc396b84ff.avif" data-site-import-responsive="22" />
+                                      <img style={{ width: "262px", height: "144px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} alt="Walta Doc Production" fetchPriority="high" src="/__l5e/assets-v1/25860efc-bba1-4943-a399-df4cdbef398c/walta-doc-production-logo.png" data-site-import-responsive="22" />
                                     </div>
                                   </a>
                                 </div>
@@ -946,7 +946,7 @@ function MobilePage() {
                                 <div className="_logo_ackza_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqn9" id="comp-mb7ogqrp_r_comp-mrxyjqn9">
                                   <a className="_linkLayer_ackza_12" href="/" target="_self">
                                     <div data-ce="wow-image" className="_image_8j9vj_1" style={{ "--wix-img-max-width": "max(1076px, 100%)" } as CSSProperties}>
-                                      <img style={{ width: "120px", height: "44px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} alt="The-Silence-We-Flee-logo" fetchPriority="high" src="/site-assets/60a5008376c8766a.avif" />
+                                      <img style={{ width: "120px", height: "44px", objectFit: "contain", objectPosition: "center center" } as CSSProperties} alt="Walta Doc Production" fetchPriority="high" src="/site-assets/60a5008376c8766a.avif" />
                                     </div>
                                   </a>
                                 </div>
