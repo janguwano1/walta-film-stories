@@ -75,6 +75,20 @@
 
 :root {
   --radius: 0.625rem;
+  --admin-bg: oklch(0.145 0.025 255);
+  --admin-surface: oklch(0.19 0.03 255);
+  --admin-surface-raised: oklch(0.225 0.032 255);
+  --admin-foreground: oklch(0.96 0.015 90);
+  --admin-muted: oklch(0.72 0.025 255);
+  --admin-border: oklch(0.95 0.02 90 / 12%);
+  --admin-gold: oklch(0.79 0.14 82);
+  --admin-gold-foreground: oklch(0.18 0.035 75);
+  --admin-success: oklch(0.72 0.14 155);
+  --admin-danger: oklch(0.68 0.18 28);
+  --viewer-bg: oklch(0.105 0.022 255);
+  --viewer-surface: oklch(0.17 0.028 255);
+  --viewer-foreground: oklch(0.96 0.015 90);
+  --viewer-muted: oklch(0.72 0.025 255);
   --film-hero-overlay: linear-gradient(90deg,var(--background) 4%,color-mix(in oklab,var(--background) 94%,transparent) 28%,color-mix(in oklab,var(--background) 35%,transparent) 62%,transparent 85%);
   --film-hero-mobile-overlay: linear-gradient(0deg,var(--background),color-mix(in oklab,var(--background) 88%,transparent) 50%,transparent);
   --film-poster-overlay: linear-gradient(0deg,color-mix(in oklab,var(--background) 92%,transparent),transparent 55%);
