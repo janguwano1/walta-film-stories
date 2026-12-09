@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { createFileRoute, Link } from '@tanstack/react-router';
+import { createFileRoute, Link, useNavigate } from '@tanstack/react-router';
 import { ArrowUpRight, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -67,6 +67,8 @@ function Projects() {
   const [active, setActive] = useState<Entry | null>(null);
   const [buying, setBuying] = useState<Entry | null>(null);
   const [columns, setColumns] = useState(4);
+  const navigate = useNavigate();
+  const openFilm = (e: Entry) => navigate({ to: '/films/$slug', params: { slug: e.tone } });
   const visible = entries.filter(e => filter === 'All' || e.category === filter);
 
   useEffect(() => {
@@ -81,7 +83,7 @@ function Projects() {
 
   return (
     <main className="films-page">
-      <HeroSlide slides={slides} onOpen={i => setActive(entries[i] ?? null)} heading={<div className="films-masthead"><h1><span>WALTADOCS</span> · FILMS & PROJECTS</h1></div>} />
+      <HeroSlide slides={slides} onOpen={i => { const e = entries[i]; if (e) openFilm(e); }} heading={<div className="films-masthead"><h1><span>WALTADOCS</span> · FILMS & PROJECTS</h1></div>} />
 
       <section className="film-collection" aria-labelledby="film-collection-title">
         <div className="section-top">
@@ -99,7 +101,7 @@ function Projects() {
           {visible.map((e, i) => (
             <article key={e.title} className={i >= lastRowStart ? 'film-item is-last-row' : 'film-item'}>
               <div className="film-preview">
-              <Button className={`film-poster poster-${e.tone}`} aria-label={`View ${e.title}`} onClick={() => setActive(e)}>
+              <Button className={`film-poster poster-${e.tone}`} aria-label={`View ${e.title}`} onClick={() => openFilm(e)}>
                 <img className="film-poster-img" src={filmArt[e.tone]} alt="" loading="lazy" />
               </Button>
               <div className="film-preview-details">

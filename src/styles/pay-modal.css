@@ -1,0 +1,52 @@
+.pay-modal.pay-modal{box-sizing:border-box;width:94vw;max-width:900px;max-height:92vh;overflow:auto;padding:0;gap:0;background:#fff;color:#1f1f1f;border:0;border-radius:18px;font-family:inherit}
+.pay-modal *{box-sizing:border-box;min-width:0}
+.pay-modal>button[class*="absolute"]{top:26px;right:26px;color:#333}
+.pay-head{padding:24px 56px 18px 24px;border-bottom:1px solid #eee}
+.pay-head h2{margin:0;font-size:24px;font-weight:800;color:#222;line-height:1.2}
+.pay-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px;padding:22px 24px 26px;align-items:start}
+.pay-label{margin:0 0 14px;font-size:12px;letter-spacing:.12em;color:#666}
+.pay-list{display:grid;gap:10px}
+.pay-row{display:grid;grid-template-columns:auto 64px minmax(0,1fr) auto;align-items:center;gap:14px;padding:14px 18px;border:1px solid #e3e3e3;border-radius:10px;cursor:pointer;font-size:16px}
+.pay-row.is-active{border:2px solid #e8b628}
+.pay-row input{accent-color:#c99a14;width:16px;height:16px}
+.pay-row small{color:#777;font-size:14px}
+.pay-row-cur{color:#888;font-size:13px}
+.pay-fine{margin:10px 0 0;font-size:13px;line-height:1.5;color:#777}
+.pay-summary{display:flex;flex-direction:column;padding:22px;border:1px solid #e3e3e3;border-radius:14px}
+.pay-field{display:flex;flex-direction:column;gap:8px;margin-top:16px;font-size:13px;font-weight:600;color:#444}
+.pay-summary .pay-field{margin-top:0}
+.pay-field input,.pay-field textarea{width:100%;padding:12px 14px;border:1px solid #ddd;border-radius:10px;font:inherit;font-weight:400;font-size:16px;color:#222;background:#fff;resize:vertical}
+.pay-film{margin:14px 0 0;font-size:17px;color:#222}
+.pay-summary>.pay-film:first-child{margin-top:0}
+.pay-line{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #eee;font-size:14px;color:#333}
+.pay-line:first-of-type{margin-top:14px}
+.pay-due{display:flex;justify-content:space-between;align-items:baseline;padding-top:14px;font-size:18px}
+.pay-due strong{font-size:22px;font-weight:800}
+.pay-submit{margin-top:18px;width:100%;padding:16px;border:0;border-radius:6px;background:#5aa7d9;color:#fff;font-weight:800;font-size:16px;letter-spacing:.04em;cursor:pointer}
+.pay-submit:hover{background:#3d8fc6}
+.pay-notice{margin:12px 0 0;font-size:13px;color:#8a5a00}
+.pay-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pay-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 6px;border:1px solid #e3e3e3;border-radius:10px;background:#fff;cursor:pointer;color:#222}
+.pay-tile strong{font-size:16px}
+.pay-tile span{font-size:13px;color:#666}
+.pay-tile.is-active{border:2px solid #e8b628}
+.pay-amount{margin-top:16px;padding:24px;background:#f2eee6;border-radius:14px}
+.pay-amount .pay-label{font-weight:700;color:#7a6a50}
+.pay-amount-input{display:flex;align-items:center;gap:14px;font-size:20px;font-weight:800;color:#222}
+.pay-amount-input input{flex:1;width:100%;border:0;border-bottom:2px solid #ddd6c8;background:transparent;font:inherit;font-size:44px;padding:4px 0;outline:none}
+.pay-presets{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.pay-presets button{padding:12px;border:2px solid #333;border-radius:4px;background:#e9e3d7;font-weight:800;font-size:16px;cursor:pointer}
+.pay-badge{display:inline-flex;align-items:center;height:26px;font-weight:900;font-style:italic}
+.pay-card b{color:#1a1f71;font-size:13px;margin-right:2px}
+.pay-card i{width:16px;height:16px;border-radius:50%;background:#eb001b;display:inline-block}
+.pay-card i+i{background:#f79e1b;margin-left:-7px;opacity:.9}
+.pay-momo{gap:3px}
+.pay-momo b{background:#ffcb05;color:#1a1a1a;font-size:10px;padding:5px 4px;border-radius:2px}
+.pay-momo i{width:18px;height:18px;border:3px solid #e40000;border-left-color:transparent;border-radius:50%;display:inline-block}
+.pay-paypal{color:#003087;font-size:24px;font-family:Arial,sans-serif}
+.donate-button{display:inline-flex;align-items:center;padding:10px 20px;border:0;border-radius:999px;background:#e8b628;color:#1a1a1a;font-family:"arial black",arial,sans-serif;font-weight:900;font-size:14px;letter-spacing:.06em;cursor:pointer;white-space:nowrap}
+.donate-button:hover{background:#f5c94a}
+.bio-header .donate-button{margin-left:auto;margin-right:3.511%}
+.home-donate{position:absolute;top:24px;right:24px;z-index:60}
+@media(max-width:760px){.pay-body{grid-template-columns:minmax(0,1fr)}.pay-head h2{font-size:20px}.bio-header .donate-button{margin-right:8px;padding:8px 14px;font-size:12px}.home-donate{top:14px;right:72px}}
+.bio-header .donate-button + .bio-menu-button{margin-left:0}

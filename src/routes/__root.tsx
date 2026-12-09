@@ -16,6 +16,7 @@ import appCss from "../styles.css?url";
 import "../styles/bio.css";
 import "../styles/portfolio.css";
 import { SiteHeader } from "@/components/portfolio/SiteHeader";
+import { DonateButton } from "@/components/portfolio/DonateDialog";
 import { SiteFooter } from "@/components/portfolio/SiteFooter";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
@@ -158,7 +159,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      {isHome ? <Outlet /> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><SiteFooter /></div>}
+      {isHome ? <><DonateButton className="home-donate" /><Outlet /></> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><SiteFooter /></div>}
     </QueryClientProvider>
   );
 }

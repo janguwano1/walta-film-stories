@@ -373,7 +373,7 @@
 .bx-skills span { padding:12px 24px; border-radius:999px; background:color-mix(in oklab,var(--accent) 14%,var(--background)); font-size:14px; font-weight:600; }
 .bx-services,.bx-awards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; }
 .bx-awards { grid-template-columns:repeat(4,minmax(0,1fr)); text-align:center; }
-.bx-services div { padding:30px; border-radius:18px; background:color-mix(in oklab,var(--accent) 8%,var(--background)); }
+.bx-services div,.bx-awards div { padding:30px; border-radius:18px; background:color-mix(in oklab,var(--accent) 8%,var(--background)); }
 .bx-services h3,.bx-awards h3 { font-size:18px; margin:0 0 10px; color:var(--accent); }
 .bx-services p,.bx-awards p { color:var(--muted-foreground); font-size:14px; line-height:1.7; margin:0; }
 .bx-process { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(4,1fr); gap:18px; counter-reset:none; }
