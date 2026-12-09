@@ -7,7 +7,7 @@ export function SiteFooter() {
       <div className="site-footer-inner">
         <h2 className="site-footer-title">FOLLOW WALTA</h2>
         <SocialLinks />
-        <p className="site-footer-brand">WALTA GABRIEL</p>
+        <p className="site-footer-brand">WALTA DOC PRODUCTION</p>
         <div className="site-footer-row">
           <div>
             <p className="site-footer-contact-label">Contact</p>
@@ -15,7 +15,7 @@ export function SiteFooter() {
               {contactEmail}
             </a>
           </div>
-          <p className="site-footer-copy">© 2026 Walta Gabriel Busulwa. All rights reserved.</p>
+          <p className="site-footer-copy">© 2026 Walta Doc Production. All rights reserved.</p>
         </div>
       </div>
     </footer>

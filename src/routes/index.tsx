@@ -20,7 +20,7 @@ import heroSidePortrait from "../assets/hassan-docvillage-portrait.jpg.asset.jso
 import { recolorCapturedCSS } from "../styles/recolor";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
-  head: () => ({ meta: [{"title": "Walta Gabriel — Filmmaker"}, {"name": "description", "content": "Explore the films, updates and behind-the-scenes work of Ugandan-Canadian filmmaker Walta Gabriel Busulwa."}, {"property": "og:title", "content": "Walta Gabriel — Filmmaker"}, {"property": "og:description", "content": "Explore the films, updates and behind-the-scenes work of Ugandan-Canadian filmmaker Walta Gabriel Busulwa."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
+  head: () => ({ meta: [{"title": "Walta Doc Production"}, {"name": "description", "content": "Explore the films, updates and behind-the-scenes work of Ugandan-Canadian filmmaker Walta Gabriel Busulwa."}, {"property": "og:title", "content": "Walta Gabriel — Filmmaker"}, {"property": "og:description", "content": "Explore the films, updates and behind-the-scenes work of Ugandan-Canadian filmmaker Walta Gabriel Busulwa."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
   staticData: { importedDocument: { html: { "data-import-profile": "desktop", "lang": "en" }, body: { "className": "responsive no-outline", "data-import-profile": "desktop", "style": { "--scrollbar-width": "15px" } as import("react").CSSProperties }, mobile: { html: { "data-import-profile": "mobile", "lang": "en" }, body: { "className": "device-mobile-responsive responsive", "data-import-profile": "mobile", "data-site-import-popup-incomplete": "budget", "data-site-import-scroll-incomplete": "budget" }, viewport: "width=device-width, initial-scale=1" } } },
   component: Index,
 });
@@ -878,7 +878,7 @@ function DesktopPage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyjzyj _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyjzyj">
                                   <h3>
-                                    <span>WALTA GABRIEL</span>
+                                    <span>WALTA DOC PRODUCTION</span>
                                   </h3>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk08f _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk08f">
@@ -892,7 +892,7 @@ function DesktopPage() {
                                   </p>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk0ru _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk0ru">
-                                  <p>© 2026 Walta Gabriel Busulwa. All rights reserved.</p>
+                                  <p>© 2026 Walta Doc Production. All rights reserved.</p>
                                 </div>
                               </div>
                             </div>
@@ -1703,7 +1703,7 @@ function MobilePage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyjzyj _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyjzyj">
                                   <h3>
-                                    <span>WALTA GABRIEL</span>
+                                    <span>WALTA DOC PRODUCTION</span>
                                   </h3>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk08f _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk08f">
@@ -1717,7 +1717,7 @@ function MobilePage() {
                                   </p>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk0ru _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk0ru">
-                                  <p>© 2026 Walta Gabriel Busulwa. All rights reserved.</p>
+                                  <p>© 2026 Walta Doc Production. All rights reserved.</p>
                                 </div>
                               </div>
                             </div>

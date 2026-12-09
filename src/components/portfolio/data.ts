@@ -38,5 +38,5 @@ export const photos: GalleryPhoto[] = [
  {src:'/site-assets/c9292980e9577b5b.png',title:'Sound on set',category:'Behind the scenes'},
 ];
 export function pageMeta(title:string, description:string) {
- return {meta:[{title:`${title} — Walta Gabriel Busulwa`},{name:'description',content:description},{property:'og:title',content:`${title} — Walta Gabriel Busulwa`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]};
+ return {meta:[{title:`${title} — Walta Doc Production`},{name:'description',content:description},{property:'og:title',content:`${title} — Walta Doc Production`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]};
 }

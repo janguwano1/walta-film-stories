@@ -87,10 +87,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Walta Gabriel" },
+      { title: "Walta Doc Production" },
       { name: "description", content: "Walta Gabriel Busulwa — Ugandan-Canadian filmmaker. Films, press updates, gallery and contact." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Walta Gabriel" },
+      { property: "og:title", content: "Walta Doc Production" },
       { property: "og:description", content: "Walta Gabriel Busulwa — Ugandan-Canadian filmmaker. Films, press updates, gallery and contact." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
