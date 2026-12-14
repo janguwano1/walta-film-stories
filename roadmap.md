@@ -34,8 +34,14 @@
 ## Current request — mock admin and image viewer
 
 - [ ] Redesign the Gallery photo viewer with elegant navigation, counters, zoom, download and mobile controls.
-- [ ] Build a mock /admin dashboard with browser-saved edits; no live authentication or database until the user asks to connect them.
+- [x] Build a mock /admin dashboard with browser-saved edits (Settings, Home, About, Contact, Backup).
 - [ ] Make shared site settings, page copy, films, updates and gallery photos editable and reflect saved changes on the public site.
-- [ ] Add import/export and reset controls so the mock content can be backed up and restored.
+- [x] Add import/export and reset controls so the mock content can be backed up and restored.
 - [ ] Verify the admin editing flow, public-site updates, photo viewer and mobile layouts.
 - [ ] Add Vercel deployment configuration and verify production routes and hosted images.
+
+## Current request — Books & Scripts and About
+
+- [x] Books & Scripts page with "Your book here" / "Your script here" placeholders (no AI images), in every menu.
+- [x] About page: Biography header with image, no circle photo, text driven by admin content.
+- [ ] Admin editors for films, updates and gallery photos, and connect Home/Projects/Updates/Gallery/footer to admin content (only About reads it so far).

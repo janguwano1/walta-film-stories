@@ -11,8 +11,10 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AdminRouteImport } from './routes/admin'
 import { Route as BioRouteImport } from './routes/bio'
 import { Route as Blank2RouteImport } from './routes/blank-2'
+import { Route as BooksScriptsRouteImport } from './routes/books-scripts'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EventsRouteImport } from './routes/events'
 import { Route as GalleryRouteImport } from './routes/gallery'
@@ -31,6 +33,11 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BioRoute = BioRouteImport.update({
   id: '/bio',
   path: '/bio',
@@ -39,6 +46,11 @@ const BioRoute = BioRouteImport.update({
 const Blank2Route = Blank2RouteImport.update({
   id: '/blank-2',
   path: '/blank-2',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BooksScriptsRoute = BooksScriptsRouteImport.update({
+  id: '/books-scripts',
+  path: '/books-scripts',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -80,8 +92,10 @@ const FilmsSlugRoute = FilmsSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/bio': typeof BioRoute
   '/blank-2': typeof Blank2Route
+  '/books-scripts': typeof BooksScriptsRoute
   '/contact': typeof ContactRoute
   '/events': typeof EventsRoute
   '/gallery': typeof GalleryRoute
@@ -93,8 +107,10 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/bio': typeof BioRoute
   '/blank-2': typeof Blank2Route
+  '/books-scripts': typeof BooksScriptsRoute
   '/contact': typeof ContactRoute
   '/events': typeof EventsRoute
   '/gallery': typeof GalleryRoute
@@ -107,8 +123,10 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/bio': typeof BioRoute
   '/blank-2': typeof Blank2Route
+  '/books-scripts': typeof BooksScriptsRoute
   '/contact': typeof ContactRoute
   '/events': typeof EventsRoute
   '/gallery': typeof GalleryRoute
@@ -122,8 +140,10 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/admin'
     | '/bio'
     | '/blank-2'
+    | '/books-scripts'
     | '/contact'
     | '/events'
     | '/gallery'
@@ -135,8 +155,10 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about'
+    | '/admin'
     | '/bio'
     | '/blank-2'
+    | '/books-scripts'
     | '/contact'
     | '/events'
     | '/gallery'
@@ -148,8 +170,10 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/admin'
     | '/bio'
     | '/blank-2'
+    | '/books-scripts'
     | '/contact'
     | '/events'
     | '/gallery'
@@ -162,8 +186,10 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AdminRoute: typeof AdminRoute
   BioRoute: typeof BioRoute
   Blank2Route: typeof Blank2Route
+  BooksScriptsRoute: typeof BooksScriptsRoute
   ContactRoute: typeof ContactRoute
   EventsRoute: typeof EventsRoute
   GalleryRoute: typeof GalleryRoute
@@ -189,6 +215,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/bio': {
       id: '/bio'
       path: '/bio'
@@ -201,6 +234,13 @@ declare module '@tanstack/react-router' {
       path: '/blank-2'
       fullPath: '/blank-2'
       preLoaderRoute: typeof Blank2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/books-scripts': {
+      id: '/books-scripts'
+      path: '/books-scripts'
+      fullPath: '/books-scripts'
+      preLoaderRoute: typeof BooksScriptsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -258,8 +298,10 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AdminRoute: AdminRoute,
   BioRoute: BioRoute,
   Blank2Route: Blank2Route,
+  BooksScriptsRoute: BooksScriptsRoute,
   ContactRoute: ContactRoute,
   EventsRoute: EventsRoute,
   GalleryRoute: GalleryRoute,

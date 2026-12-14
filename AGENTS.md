@@ -47,3 +47,5 @@ use the editor.
 - Render verified social accounts from one shared list in Home tree repair, Contact and the shared footer so captured links cannot diverge.
 - Keep the Home closing video in one browser-safe component with muted inline looping and a pause control; honor reduced-motion preferences.
 - The /admin dashboard is intentionally a mock: shared content lives in SiteContentProvider and persists to browser storage until the user asks to connect live authentication and database publishing; never present it as secure multi-device administration.
+- Books & Scripts (/books-scripts) shows plain CSS placeholders until real titles arrive; the owner does not want AI-generated covers.
+- /admin renders outside the public header/footer shell (__root isAdmin) so the dashboard has its own layout.

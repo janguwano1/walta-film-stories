@@ -193,6 +193,18 @@ function DesktopPage() {
 <li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
                                             <div className="_itemWrapper_1xgw8_10">
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/books-scripts" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">BOOKS &amp; SCRIPTS</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/contact" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
                                                     <span className="_label_1xgw8_18" data-part="label">CONTACT</span>
@@ -1009,6 +1021,18 @@ function MobilePage() {
                                                 <a className="" href="/gallery" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
                                                     <span className="_label_1xgw8_18" data-part="label">GALLERY</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/books-scripts" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">BOOKS &amp; SCRIPTS</span>
                                                   </span>
                                                 </a>
                                               </div>

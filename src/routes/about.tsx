@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import portrait from "../assets/hero-portrait-cutout.png.asset.json";
+import banner from "../assets/hero-background.jpg.asset.json";
+import { useSiteContent } from "@/components/site-content/SiteContentProvider";
 import "../styles/bio.css";
 import { filmArt } from "@/components/portfolio/filmArt";
 
@@ -44,29 +46,25 @@ export const Route = createFileRoute("/about")({
 
 function BioPage() {
   const stills = [filmArt["taxi"], filmArt["disco"], filmArt["zona"]];
+  const about = useSiteContent().content.about;
   return (
     <div className="bio-page bx">
       <main>
-        <section className="bx-hero" aria-labelledby="bio-title">
-          <div className="bx-hero-copy">
-            <p className="bx-eyebrow">Ugandan–Canadian filmmaker</p>
-            <h1 id="bio-title">WALTA GABRIEL<br /><em>BUSULWA.</em></h1>
-            <p className="bx-lead">Writer, director and producer crafting documentary and fiction films that bridge African and diasporic stories for audiences around the world.</p>
-            <div className="bx-actions">
-              <Button asChild className="bx-btn"><a href="#selected-work">VIEW MY FILMS</a></Button>
-              <Button asChild className="bx-btn"><Link to="/contact">START A PROJECT</Link></Button>
-            </div>
+        <section className="bx-bio-banner" aria-labelledby="bio-title" style={{ backgroundImage: `url(${banner.url})` }}>
+          <div className="bx-bio-banner-inner">
+            <p className="bx-eyebrow">{about.eyebrow}</p>
+            <h1 id="bio-title">BIOGRAPHY</h1>
+            <p className="bx-bio-name">{about.title} {about.titleAccent.replace(/\.$/, "")}</p>
           </div>
-          <div className="bx-hero-photo"><img src={portrait.url} alt="Walta Gabriel Busulwa" fetchPriority="high" /></div>
         </section>
 
-        <section id="about-walta" className="bx-about">
-          <div className="bx-about-photo"><img src={portrait.url} alt="" /></div>
-          <div>
-            <h2 className="bx-title">ABOUT ME</h2>
-            <p>Walta Gabriel Busulwa is a multiple award-winning Ugandan-Canadian filmmaker. His films move through Afrofuturism, Pan-Africanism, global development and Black Canadian cinema.</p>
-            <p>His shorts, including Akello, BiBi MTOTO and The Refuge, and his documentary Matooke: Masaka to Toronto have screened internationally. He studied Film at Toronto Metropolitan University and joined labs including Cinephilia Film & TV Workroom, Interaction Doc Lab and Ogo-Tawa Black Arts Lab.</p>
-            <p className="bx-sign">“Every ordinary story deserves a chance.”</p>
+        <section id="about-walta" className="bx-bio-text">
+          <p className="bx-lead">{about.lead}</p>
+          {about.paragraphs.map((p) => <p key={p}>{p}</p>)}
+          <p className="bx-sign">“{about.quote.replace(/^“|”$/g, "")}”</p>
+          <div className="bx-actions">
+            <Button asChild className="bx-btn"><a href="#selected-work">VIEW MY FILMS</a></Button>
+            <Button asChild className="bx-btn"><Link to="/contact">START A PROJECT</Link></Button>
           </div>
         </section>
 

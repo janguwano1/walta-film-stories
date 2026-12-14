@@ -19,6 +19,8 @@ import "../styles/classic.css";
 import { SiteHeader } from "@/components/portfolio/SiteHeader";
 import { DonateButton } from "@/components/portfolio/DonateDialog";
 import { SiteFooter } from "@/components/portfolio/SiteFooter";
+import { Toaster } from "@/components/ui/sonner";
+import { SiteContentProvider } from "@/components/site-content/SiteContentProvider";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -156,11 +158,15 @@ function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const matches = useImportedMatches();
   const isHome = matches.at(-1)?.pathname === "/";
+  const isAdmin = matches.at(-1)?.pathname.startsWith("/admin") ?? false;
 
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      {isHome ? <><DonateButton className="home-donate" /><Outlet /></> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><SiteFooter /></div>}
+      <SiteContentProvider>
+      {isAdmin ? <Outlet /> : isHome ? <><DonateButton className="home-donate" /><Outlet /></> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><SiteFooter /></div>}
+      </SiteContentProvider>
+      <Toaster />
     </QueryClientProvider>
   );
 }

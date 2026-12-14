@@ -3,7 +3,7 @@ import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { DonateButton } from '@/components/portfolio/DonateDialog';
 
-const nav = [['Home','/'],['About','/about'],['Projects','/projects'],['Updates','/updates'],['Gallery','/gallery'],['Contact','/contact']] as const;
+const nav = [['Home','/'],['About','/about'],['Projects','/projects'],['Updates','/updates'],['Gallery','/gallery'],['Books & Scripts','/books-scripts'],['Contact','/contact']] as const;
 
 function MenuIcon() {
   return (

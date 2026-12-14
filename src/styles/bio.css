@@ -410,3 +410,14 @@
   .bx-services div { padding:22px; }
   .bx-awards { grid-template-columns:1fr; gap:24px; }
 }
+.bx-bio-banner { position:relative; min-height:clamp(300px,48vh,460px); margin:16px 0 0; border-radius:20px; overflow:hidden; background-size:cover; background-position:center 30%; display:flex; align-items:flex-end; }
+.bx-bio-banner::before { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgb(0 0 0 / .15),rgb(0 0 0 / .72)); }
+.bx-bio-banner-inner { position:relative; padding:clamp(22px,4vw,48px); color:#fff; }
+.bx-bio-banner .bx-eyebrow { color:rgb(255 255 255 / .8); }
+.bx-bio-banner h1 { font-family:benzin,Arial,sans-serif; font-size:clamp(34px,6vw,72px); line-height:1; margin:6px 0 10px; color:#fff; }
+.bx-bio-name { margin:0; letter-spacing:.12em; text-transform:uppercase; font-size:14px; color:var(--accent); }
+.bx-bio-text { max-width:820px; margin:0 auto; padding:40px 0 32px; }
+.bx-bio-text p { color:var(--muted-foreground); line-height:1.85; }
+.bx-bio-text .bx-lead { color:var(--foreground); font-size:19px; }
+@media (max-width:700px) { .bx-bio-banner { min-height:260px; border-radius:14px; } .bx-bio-text { padding:26px 0 20px; } .bx-bio-text .bx-lead { font-size:16px; } }
+.bx-bio-text p { margin:0 0 16px; }
