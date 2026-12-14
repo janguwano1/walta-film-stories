@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import portrait from "../assets/hero-portrait-cutout.png.asset.json";
-import banner from "../assets/hero-background.jpg.asset.json";
+import banner from "../assets/hero-portrait.jpg.asset.json";
 import { useSiteContent } from "@/components/site-content/SiteContentProvider";
 import "../styles/bio.css";
 import { filmArt } from "@/components/portfolio/filmArt";
@@ -50,14 +50,15 @@ function BioPage() {
   return (
     <div className="bio-page bx">
       <main>
-        <section className="bx-bio-banner" aria-labelledby="bio-title" style={{ backgroundImage: `url(${banner.url})` }}>
+        <div className="bx-split">
+        <aside className="bx-split-media" aria-label="Portrait of Walta Gabriel Busulwa" style={{ backgroundImage: `url(${banner.url})` }}>
           <div className="bx-bio-banner-inner">
             <p className="bx-eyebrow">{about.eyebrow}</p>
             <h1 id="bio-title">BIOGRAPHY</h1>
             <p className="bx-bio-name">{about.title} {about.titleAccent.replace(/\.$/, "")}</p>
           </div>
-        </section>
-
+        </aside>
+        <div className="bx-split-content">
         <section id="about-walta" className="bx-bio-text">
           <p className="bx-lead">{about.lead}</p>
           {about.paragraphs.map((p) => <p key={p}>{p}</p>)}
@@ -122,6 +123,8 @@ function BioPage() {
           </div>
           <img src={portrait.url} alt="" />
         </section>
+        </div>
+        </div>
       </main>
     </div>
   );
