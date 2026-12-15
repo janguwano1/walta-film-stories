@@ -126,7 +126,7 @@ export type NewsContent = z.infer<typeof newsSchema>;
 export type PhotoContent = z.infer<typeof photoSchema>;
 export type SiteSection = keyof SiteContent;
 
-export const SITE_CONTENT_STORAGE_KEY = 'walta-doc-production-content-v1';
+export const SITE_CONTENT_STORAGE_KEY = 'walta-doc-production-content-v2';
 
 export function createDefaultContent(): SiteContent {
   return {
@@ -168,8 +168,10 @@ export function createDefaultContent(): SiteContent {
       lead: 'Writer, director and producer crafting documentary and fiction films that bridge African and diasporic stories for audiences around the world.',
       aboutTitle: 'ABOUT ME',
       paragraphs: [
-        'Walta Gabriel Busulwa is a multiple award-winning Ugandan-Canadian filmmaker. His films move through Afrofuturism, Pan-Africanism, global development and Black Canadian cinema.',
-        'His shorts, including Akello, BiBi MTOTO and The Refuge, and his documentary Matooke: Masaka to Toronto have screened internationally. He studied Film at Toronto Metropolitan University and joined labs including Cinephilia Film & TV Workroom, Interaction Doc Lab and Ogo-Tawa Black Arts Lab.',
+        'Gabriel Walta Busulwa is an award-winning Ugandan-Canadian filmmaker whose work bridges African and diasporic narratives with themes of Afrofuturism, Pan-Africanism, global development, and Canadian Black cinema. He studied Film at Toronto Metropolitan University.',
+        'His shorts (Akello, BiBi MTOTO, The Refuge) and documentaries (Matooke: Masaka to Toronto) have screened internationally and earned him awards including Best Director at the Coast Film Festival (Kenya, 2018) and Best Documentary at the Uganda Film Festival (2025).',
+        'He has participated in global film labs and residencies such as Cinephilia Film & TV Workroom (USA), Interaction Doc Lab (Serbia), and Ogo-Tawa Black Arts Lab (Canada).',
+        'Gabriel is currently in post-production with Disco of the Dead (2025), in late development with Zona and Neda (short fiction fantasy drama).',
       ],
       quote: 'Every ordinary story deserves a chance.',
       craft: ['Directing', 'Screenwriting', 'Producing', 'Documentary', 'Fiction'],
