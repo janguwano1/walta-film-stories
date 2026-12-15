@@ -439,3 +439,6 @@
 .bx .bx-split-media h1 { font-size:clamp(30px,3.6vw,52px); }
 .bx .bx-split-content .bx-awards { grid-template-columns:repeat(2,minmax(0,1fr)); }
 .bx .bx-split-content .bx-awards h3 { font-size:17px; }
+/* About: header stays in place; only the right column moves with the page. */
+.bio-page:has(.bx-split) > .bio-header { position:sticky; top:0; z-index:40; }
+.bx .bx-split > .bx-split-media { background-position:center 20%; background-color:var(--muted); }

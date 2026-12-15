@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import portrait from "../assets/hero-portrait-cutout.png.asset.json";
-import banner from "../assets/hero-portrait.jpg.asset.json";
+import banner from "../assets/walta-about-portrait.jpg.asset.json";
 import { useSiteContent } from "@/components/site-content/SiteContentProvider";
 import "../styles/bio.css";
 import { filmArt } from "@/components/portfolio/filmArt";
