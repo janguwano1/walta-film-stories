@@ -5,6 +5,7 @@ import banner from "../assets/walta-about-portrait.jpg.asset.json";
 import { useSiteContent } from "@/components/site-content/SiteContentProvider";
 import "../styles/bio.css";
 import { filmArt } from "@/components/portfolio/filmArt";
+import { SocialLinks } from "@/components/portfolio/SocialLinks";
 
 const selectedWork = [
   {
@@ -46,20 +47,25 @@ export const Route = createFileRoute("/about")({
 
 function BioPage() {
   const stills = [filmArt["taxi"], filmArt["disco"], filmArt["zona"]];
-  const about = useSiteContent().content.about;
+  const { about, settings } = useSiteContent().content;
+  const facts = [about.eyebrow, ...settings.location.split(" · ")];
   return (
     <div className="bio-page bx">
       <main>
         <div className="bx-split">
         <aside className="bx-split-media" aria-label="Portrait of Walta Gabriel Busulwa" style={{ backgroundImage: `url(${banner.url})` }}>
-          <div className="bx-bio-banner-inner">
-            <p className="bx-eyebrow">{about.eyebrow}</p>
-            <h1 id="bio-title">BIOGRAPHY</h1>
-            <p className="bx-bio-name">{about.title} {about.titleAccent.replace(/\.$/, "")}</p>
+          <div className="bx-photo-caption">
+            <p className="bx-photo-name">{about.title} {about.titleAccent.replace(/\.$/, "")}</p>
+            <p className="bx-photo-role">Filmmaker</p>
+            <SocialLinks />
           </div>
         </aside>
         <div className="bx-split-content">
         <section id="about-walta" className="bx-bio-text">
+          <h1 id="bio-title" className="bx-about-title">{about.aboutTitle}</h1>
+          <p className="bx-about-facts">
+            {facts.map((f, i) => <span key={f}>{i > 0 && <i aria-hidden="true">/</i>}{f}</span>)}
+          </p>
           <p className="bx-lead">{about.lead}</p>
           {about.paragraphs.map((p) => <p key={p}>{p}</p>)}
           <p className="bx-sign">“{about.quote.replace(/^“|”$/g, "")}”</p>
@@ -68,6 +74,7 @@ function BioPage() {
             <Button asChild className="bx-btn"><Link to="/contact">START A PROJECT</Link></Button>
           </div>
         </section>
+        <hr className="bx-about-divider" />
 
         <section id="selected-work" className="bx-section" aria-labelledby="work-title">
           <h2 id="work-title" className="bx-title bx-center">FEATURED PROJECTS</h2>

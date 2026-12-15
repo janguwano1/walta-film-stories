@@ -442,3 +442,18 @@
 /* About: header stays in place; only the right column moves with the page. */
 .bio-page:has(.bx-split) > .bio-header { position:sticky; top:0; z-index:40; }
 .bx .bx-split > .bx-split-media { background-position:center 20%; background-color:var(--muted); }
+/* About header, after the reference layout: big title, accent facts row, intro, divider. */
+.bx .bx-split-content .bx-bio-text { padding-top:clamp(36px,5vw,64px); }
+.bx h1.bx-about-title { margin:0; font-family:public-sans,Arial,sans-serif; font-size:clamp(44px,5.2vw,70px); font-weight:800; line-height:1.1; letter-spacing:-.01em; text-transform:lowercase; color:var(--foreground); }
+.bx .bx-about-facts { display:flex; flex-wrap:wrap; align-items:center; row-gap:8px; margin:20px 0 30px; font-size:18px; font-style:italic; color:var(--accent); }
+.bx .bx-about-facts span { display:inline-flex; align-items:center; }
+.bx .bx-about-facts i { margin:0 12px; font-size:20px; color:var(--muted-foreground); }
+.bx hr.bx-about-divider { width:100%; height:1px; margin:18px 0 10px; border:0; background:color-mix(in oklab,var(--foreground) 22%,transparent); }
+.bx .bx-split-media { justify-content:center; }
+.bx-photo-caption { position:relative; width:100%; padding:0 20px clamp(28px,5vh,56px); text-align:center; color:#fff; }
+.bx .bx-photo-name { margin:0; font-family:public-sans,Arial,sans-serif; font-size:clamp(28px,3.2vw,48px); font-weight:800; line-height:1.15; color:#fff; }
+.bx .bx-photo-role { margin:10px 0 16px; font-size:18px; color:var(--accent); }
+.bx-photo-caption .verified-social-links { display:flex; justify-content:center; gap:18px; }
+.bx-photo-caption .verified-social-links a { color:#fff; }
+.bx-photo-caption .verified-social-links a:hover { color:var(--accent); }
+@media (max-width:900px) { .bx h1.bx-about-title, .bx .bx-about-facts { text-align:center; justify-content:center; } }
